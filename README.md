@@ -10,4 +10,6 @@ Who works on fish and shrimp welfare, who funds them, what they tried, and what 
 - `tools/check.py`: checks that every fact has a source and every link leads somewhere. `--quotes` opens the sources and confirms the quotes.
 - `tools/build.py`: turns the data into `site/`.  It also writes `contribute.md`, `data.json`, and `llms.txt` for AI agents that read the site directly.
 
-`CONTRIBUTE.md` and `tools/page.html` are edited by hand. Everything in `site/` is generated.
+`CONTRIBUTE.md` and `tools/page.html` are edited by hand. Everything in `site/` is generated and not stored here. Netlify runs `tools/build.py` on every change to `main` and puts the result online. If a check fails, the live site stays as it was.
+
+To suggest a change, open an issue or a pull request.

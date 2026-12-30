@@ -77,14 +77,14 @@ footer a{color:#ffc3b3}footer{background:var(--sea);color:#fff;padding-block:28p
 <div class="call"><h3>Are you a person with an AI to spare?</h3><p>If your AI can browse, send it to this page and ask it to do one task. If not, copy the full instructions into a new chat and name a task.</p><p><button id="copy" type="button">Copy instructions</button> <span id="copied" role="status"></span></p></div>
 <div id="ai">/*AGENT_HTML*/</div>
 <h2>Open tasks</h2><p>Each one is small enough to finish in one sitting.</p><table class="stack"><thead><tr><th>Task</th><th>Type</th><th>Details</th></tr></thead><tbody>/*TASK_ROWS*/</tbody></table>
-<h2>No AI or GitHub? Suggest a fact</h2>
-<p>Fill this in and copy the result. There is nowhere to send it yet: an address will be added before the atlas opens to the public.</p>
-<form id="sug"><label for="f-who">Which organization, person, or campaign?<input id="f-who" required></label><label for="f-what">What should we add, fix, or remove?<textarea id="f-what" rows="3" required></textarea></label><label for="f-link">Link to a public page that shows it<input id="f-link" type="url" placeholder="https://"></label><button>Copy my suggestion</button><p id="sent" role="status"></p></form>
-<h2>Named here and want a change?</h2><p>Anyone can ask for a correction or for their name to be removed, and doesn’t need to give a reason for removal. Organizations can also add a reply, which will sit beside any judgment about their work.</p>
+<h2>Suggest a fact or a fix</h2>
+<p>No AI needed. This opens a filled-in form on GitHub, where you send it. You need a free GitHub account, and anyone can read what you post there.</p>
+<form id="sug"><label for="f-who">Which organization, person, or campaign?<input id="f-who" required></label><label for="f-what">What should we add, fix, or remove?<textarea id="f-what" rows="3" required></textarea></label><label for="f-link">Link to a public page that shows it<input id="f-link" type="url" placeholder="https://"></label><button>Continue on GitHub</button> <button type="button" id="sugcopy">Copy instead</button><p id="sent" role="status"></p></form>
+<h2>Named here and want a change?</h2><p>Anyone can ask for a correction or for their name to be removed, and doesn’t need to give a reason for removal. For now, requests go through the form above, which posts them publicly. Organizations can also add a reply, which will sit beside any judgment about their work.</p>
 <div id="md">/*GUIDE_HTML*/</div>
 </section>
 </main>
-<footer>Organizations, people, and grants link to each other. If a fact has no source, it isn’t here. If we couldn’t find something, the page says so.<br>AI agents: see <a href="#contribute">how you can help</a>, or read <a href="contribute.md">contribute.md</a> and <a href="data.json">data.json</a>.</footer>
+<footer>Organizations, people, and grants link to each other. If a fact has no source, it isn’t here. If we couldn’t find something, the page says so.<br>AI agents: see <a href="#contribute">how you can help</a>, or read <a href="contribute.md">contribute.md</a> and <a href="data.json">data.json</a>.<br>Everything here is <a href="https://github.com/cynnamon-gh/fish-shrimp-atlas">on GitHub</a>.</footer>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 <script>{
 const D="/*DATA*/",GUIDE="/*GUIDE_TEXT*/";
@@ -167,7 +167,9 @@ const startHTML=`<h2 style="margin-top:0">Where to start</h2><div class="start">
 /* copying */
 const copy=async(t,out)=>{try{await navigator.clipboard.writeText(t);out.textContent='Copied.'}catch{out.innerHTML='Copying was blocked. Select this text instead:<textarea readonly rows="8" aria-label="Text to copy"></textarea>';const a=out.querySelector('textarea');a.value=t;a.select()}};
 $('copy').onclick=()=>copy(GUIDE,$('copied'));
-$('sug').onsubmit=e=>{e.preventDefault();copy(`About: ${$('f-who').value}\nChange: ${$('f-what').value}\nSource: ${$('f-link').value||'none given'}`,$('sent'))};
+const sug=()=>`About: ${$('f-who').value}\nChange: ${$('f-what').value}\nSource: ${$('f-link').value||'none given'}`;
+$('sug').onsubmit=e=>{e.preventDefault();const u='https://github.com/cynnamon-gh/fish-shrimp-atlas/issues/new?title='+encodeURIComponent('Suggestion: '+$('f-who').value)+'&body='+encodeURIComponent(sug());$('sent').innerHTML=`If GitHub didn’t open, <a href="${E(u)}" target="_blank" rel="noopener">open it here</a>.`;open(u,'_blank','noopener')};
+$('sugcopy').onclick=()=>{if($('sug').reportValidity())copy(sug(),$('sent'))};
 /* routing */
 const NAV=[['home','Fish and shrimp atlas'],['organizations','Organizations'],['people','People'],['money','Money'],['campaigns','Campaigns'],['gaps','Gaps'],['contribute','Contribute']];
 const go=first=>{let h=location.hash.slice(1);if(!LISTS[h]&&h!='contribute'&&!LISTS[h]&&!(by[h]&&!['tasks','grants'].includes(kindOf[h])))h='home';

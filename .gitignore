@@ -1,4 +1,5 @@
 __pycache__/
 .DS_Store
+site/
 sources/*
 !sources/README.md
