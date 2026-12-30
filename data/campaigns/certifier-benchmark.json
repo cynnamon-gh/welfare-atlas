@@ -1,0 +1,55 @@
+{
+  "id": "certifier-benchmark",
+  "name": "Scoring fish certifiers on animal welfare",
+  "org": "aquatic-life-institute",
+  "animals": [
+    "fish",
+    "shrimp"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "A yearly report that scores seafood certifiers on how well their rules protect animals.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "The group says some certifiers raised their scores by changing their rules. The report scores written rules, and does not check whether farms follow them.",
+  "facts": [
+    {
+      "label": "What it covers",
+      "value": "12 certifiers and 2 rating agencies in 2026",
+      "source": {
+        "url": "https://www.ali.fish/resource-library/benchmark-2026",
+        "title": "Aquatic Life Institute: 2026 Aquaculture Certification Schemes Benchmark",
+        "quote": "the report evaluated 12 certification schemes and 2 rating agencies",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "What changed",
+      "value": "Certified Humane raised its score to 9.5 after changes the group says its 2025 report informed",
+      "source": {
+        "url": "https://www.ali.fish/resource-library/benchmark-2026",
+        "title": "Aquatic Life Institute: 2026 Aquaculture Certification Schemes Benchmark",
+        "quote": "increasing its performance to 9.5 following the incorporation of animal welfare provisions into its standards through changes informed by ALI's 2025 Benchmark",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "What it leaves out",
+      "value": "Whether farms follow the rules",
+      "source": {
+        "url": "https://www.ali.fish/resource-library/benchmark-2026",
+        "title": "Aquatic Life Institute: 2026 Aquaculture Certification Schemes Benchmark",
+        "quote": "or the implementation of and compliance with the standards",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "What it costs to run in a year"
+  ]
+}

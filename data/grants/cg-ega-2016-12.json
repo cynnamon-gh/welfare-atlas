@@ -1,0 +1,17 @@
+{
+  "id": "cg-ega-2016-12",
+  "funder": "coefficient-giving",
+  "recipient": "eurogroup-for-animals",
+  "amount_usd": 535699,
+  "date": "2016-12",
+  "purpose": "Its first work on fish welfare",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of €498,928 ($535,699 at the time of conversion) to Eurogroup for Animals to support its work to improve fish welfare.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "eu-fish-advocacy"
+}

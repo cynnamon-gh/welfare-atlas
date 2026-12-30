@@ -1,0 +1,42 @@
+{
+  "id": "second-fish-intervention",
+  "name": "A proven, affordable way to help farmed fish beyond water quality",
+  "kind": "solution",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "India"
+  ],
+  "summary": "A leading group working on this in India tried several ideas and none became a program.",
+  "reasoning": "Farmed fish have more problems than dirty water, including how they are killed. Killing them in ice slurry seemed to work faster but was not practical or affordable for farmers. The same group is still looking, and is paying outside researchers to help. Electric stunning is in use at large tilapia plants in Mexico and Honduras, so it may be the lead to follow, but a test on catfish in Vietnam was not a clear success.",
+  "would_fill": "A research group, or a food company willing to pay more for better slaughter",
+  "facts": [
+    {
+      "label": "Evidence",
+      "value": "No new program came from about $800,000 of studies",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "unfortunately never observed the results that we would need to warrant developing a new program",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    }
+  ],
+  "links": [
+    {
+      "to": "new-fish-interventions",
+      "relation": "Shown by"
+    },
+    {
+      "to": "humane-slaughter-research",
+      "relation": "A possible lead"
+    },
+    {
+      "to": "asia-fish-welfare-network",
+      "relation": "Also testing methods"
+    }
+  ]
+}

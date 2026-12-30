@@ -1,0 +1,16 @@
+{
+  "id": "cg-ali-2023-12",
+  "funder": "coefficient-giving",
+  "recipient": "aquatic-life-institute",
+  "amount_usd": 550000,
+  "date": "2023-12",
+  "purpose": "General support",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Open Philanthropy recommended a grant of $550,000 to the Aquatic Life Institute for general support.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

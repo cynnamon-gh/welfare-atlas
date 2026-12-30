@@ -1,0 +1,9 @@
+{
+  "id": "check-ali-80k",
+  "name": "Is this one Shrimp Welfare Project grant or two?",
+  "kind": "Check a grant",
+  "detail": "The database lists $72,000 twice in early 2026, for slightly different work. Work out whether they are separate grants.",
+  "start_url": "https://funds.effectivealtruism.org/api/grants",
+  "status": "open",
+  "order": 4
+}

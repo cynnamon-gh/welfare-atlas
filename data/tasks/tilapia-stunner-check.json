@@ -1,0 +1,9 @@
+{
+  "id": "tilapia-stunner-check",
+  "name": "Check how well tilapia stunners work in practice",
+  "kind": "Independent check",
+  "detail": "Our only source for stunners at Regal Springs is the company that makes them. Find an independent source, and how many fish are stunned.",
+  "start_url": "https://aceaquatec.com/news-and-resources/news/tilapia-giant-adopts-humane-stunning-global-operations",
+  "status": "open",
+  "order": -2
+}

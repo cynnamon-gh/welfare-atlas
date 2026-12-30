@@ -1,0 +1,30 @@
+{
+  "id": "krzysztof-wojtas",
+  "name": "Krzysztof Wojtas",
+  "links": [
+    {
+      "to": "shrimp-welfare-project",
+      "relation": "Chief Executive Officer",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/team",
+        "title": "Shrimp Welfare Project: Our Team",
+        "quote": "Krzysztof Wojtas Chief Executive Officer",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "label": "Before this",
+      "value": "Led the aquatic animal program at Compassion in World Farming International",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/team",
+        "title": "Shrimp Welfare Project: Our Team",
+        "quote": "led the aquatic animal welfare programme and expert team at Compassion in World Farming International",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ]
+}

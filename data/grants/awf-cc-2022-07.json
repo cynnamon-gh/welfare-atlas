@@ -1,0 +1,27 @@
+{
+  "id": "awf-cc-2022-07",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "crustacean-compassion",
+  "amount_usd": 62537.74,
+  "date": "2022-07",
+  "purpose": "A policy advisor to get decapods into UK animal law",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+    "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+    "quote": "The Animal Welfare Fund provided a $62,537.74 grant to Crustacean Compassion from July 2022 to July 2023.",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "uk-decapod-protection",
+  "outcome": {
+    "label": "What the funder reported",
+    "value": "Meetings with senior Conservative Party leaders and key figures in Scotland and Wales",
+    "source": {
+      "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+      "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+      "quote": "secured multiple productive meetings with senior leadership in the UK Conservative Party",
+      "checked": "2026-12-30",
+      "seen": "page"
+    }
+  }
+}

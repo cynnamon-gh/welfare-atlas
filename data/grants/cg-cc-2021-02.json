@@ -1,0 +1,17 @@
+{
+  "id": "cg-cc-2021-02",
+  "funder": "coefficient-giving",
+  "recipient": "crustacean-compassion",
+  "amount_usd": 786830,
+  "date": "2021-02",
+  "purpose": "General support over two years",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Open Philanthropy recommended a grant of £575,000 (approximately $786,830 at the time of conversion) over two years to Crustacean Compassion for general support.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "note": "The grant was £575,000. The dollar figure is the funder’s own conversion."
+}

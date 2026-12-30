@@ -1,0 +1,141 @@
+{
+  "id": "new-fish-interventions",
+  "name": "Search for a second fish welfare program",
+  "org": "fish-welfare-initiative",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "India"
+  ],
+  "summary": "Fish Welfare Initiative set out to find and test a new way to help farmed fish by the end of 2026.",
+  "outcome": "did not work",
+  "judged_by": "the organization itself",
+  "why": "Two years and about $800,000 of studies did not produce a second program. The group calls the overall result “a mixed bag” and says the studies were still worth doing.",
+  "facts": [
+    {
+      "label": "Fortified feed",
+      "value": "Fish grew faster, but there was no clear welfare benefit, and the feed was probably too expensive",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "though fishes did grow faster, we never observed a clear welfare benefit",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "Satellite water monitoring",
+      "value": "The models were not accurate enough to be useful",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "we were unable to build or identify models accurate enough to be useful",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "Killing fish in ice slurry",
+      "value": "Fish seemed to lose consciousness faster, but the benefit is uncertain and it was never practical or affordable",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "though we are still uncertain how significant the welfare benefit is. Ultimately, it was never economically or practically viable.",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "The group’s own view",
+      "value": "The studies were worthwhile, because it now knows what not to scale",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "we do still think these studies were worthwhile, as negative results are still results",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "What comes next",
+      "value": "More research, including studies by outside groups. It aims to have three new or improved methods by 2029",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "Have three new or improved interventions ready to scale",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Whether the full study data is public"
+  ],
+  "spending": [
+    {
+      "amount_usd": 800000,
+      "period": "About two years",
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "We invested significantly in this goal (about $800,000 over two years on conducting various studies), but unfortunately never observed the results that we would need to warrant developing a new program.",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      },
+      "note": "An approximate figure. It overlaps with the yearly budgets below, so don’t add them together."
+    },
+    {
+      "amount_usd": 328389,
+      "period": "2026, research and development",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/strategy-2026",
+        "title": "Fish Welfare Initiative: 2026 budget (spreadsheet linked from its site)",
+        "quote": "Research & Development (R&D) 328389",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-budget-2026.xlsx"
+      },
+      "note": "Set aside for satellite water monitoring, fortified feed, and smaller studies."
+    },
+    {
+      "amount_usd": 96995,
+      "period": "2026, better slaughter methods",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/strategy-2026",
+        "title": "Fish Welfare Initiative: 2026 budget (spreadsheet linked from its site)",
+        "quote": "The only exploratory program we are conducting right now is our improved slaughter initiative",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-budget-2026.xlsx"
+      },
+      "note": "From the budget line for exploratory programs."
+    },
+    {
+      "amount_usd": 315400,
+      "period": "2024, research and development",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1bbNlTFpH6vAHjDwwlU1As5WC7gileDL43FwykPoOKBU/edit?gid=750427486",
+        "title": "Fish Welfare Initiative: 2024 budget (spreadsheet)",
+        "quote": "Research & Development (R&D)",
+        "checked": "2026-12-30",
+        "seen": "page"
+      },
+      "note": "Rounded, because the sheet converts from rupees at the current rate."
+    }
+  ]
+}

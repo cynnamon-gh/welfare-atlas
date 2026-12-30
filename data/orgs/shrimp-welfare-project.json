@@ -1,0 +1,88 @@
+{
+  "id": "shrimp-welfare-project",
+  "name": "Shrimp Welfare Project",
+  "summary": "Works with the seafood industry to make shrimp farming, and especially slaughter, less painful.",
+  "role": "charity",
+  "animals": [
+    "shrimp"
+  ],
+  "countries": [
+    "India",
+    "Vietnam",
+    "Honduras",
+    "Ecuador",
+    "Indonesia",
+    "Sri Lanka",
+    "Venezuela",
+    "Thailand",
+    "Nigeria"
+  ],
+  "work": [
+    "corporate",
+    "farmer support",
+    "research"
+  ],
+  "facts": [
+    {
+      "label": "Main program",
+      "value": "Gives producers electrical stunners at little or no cost",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/humane-slaughter-initiative",
+        "title": "Shrimp Welfare Project: Humane Slaughter Initiative",
+        "quote": "By providing electrical stunners and technical guidance to aquaculture operations at minimal or no cost",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Partners",
+      "value": "More than 30 producers",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/humane-slaughter-initiative",
+        "title": "Shrimp Welfare Project: Humane Slaughter Initiative",
+        "quote": "we have partnered with more than 30 producers to improve welfare on their farms",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Work in India",
+      "value": "Trains farmers and gives them technical help",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/farmer-engagement-india",
+        "title": "Shrimp Welfare Project: Farmer Engagement, India",
+        "quote": "We provide technical assistance so farmers can implement suggested practices",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Legal status",
+      "value": "Registered charity in the United Kingdom, number 1204414",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/",
+        "title": "Shrimp Welfare Project: home page",
+        "quote": "Shrimp Welfare Project is a registered charity in the United Kingdom (Charity Number: 1204414)",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [
+    {
+      "to": "ambitious-impact",
+      "relation": "Launched through",
+      "source": {
+        "url": "https://www.ambitiousimpact.com/our-charities",
+        "title": "Ambitious Impact: Our charities",
+        "quote": "Founded by Andres and Aaron, who brought backgrounds in finance and entrepreneurship, Shrimp Welfare Project is helping build the field of shrimp welfare.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "unknown": [
+    "Total yearly budget",
+    "Number of staff"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "ben-sturgeon",
+  "name": "Ben Sturgeon",
+  "links": [
+    {
+      "to": "crustacean-compassion",
+      "relation": "Chief Executive",
+      "source": {
+        "url": "https://fishfocus.co.uk/seafood-industry-and-welfare-groups-unite-as-uk-signals-end-to-live-boiling/",
+        "title": "Fish Focus: UK signals end to live boiling",
+        "quote": null,
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    }
+  ],
+  "facts": []
+}

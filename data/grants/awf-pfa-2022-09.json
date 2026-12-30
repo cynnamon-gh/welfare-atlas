@@ -1,0 +1,28 @@
+{
+  "id": "awf-pfa-2022-09",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "planet-for-all-hong-kong",
+  "amount_usd": 63000,
+  "date": "2022-09",
+  "purpose": "Staff, marketing, a website, and professional services to start an aquatic animal welfare movement in Hong Kong",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+    "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+    "quote": "The Animal Welfare Fund provided a $63,000 grant to Planet For All Hong Kong from September 2022 to August 2023.",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "hong-kong-aquatic-welfare",
+  "note": "The date is the month the funding period began. It ran to August 2023.",
+  "outcome": {
+    "label": "What the funder reported",
+    "value": "A public education campaign, and a meeting with the government's Aquaculture Division",
+    "source": {
+      "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+      "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+      "quote": "met with the Aquaculture Division of the Hong Kong government. The organization successfully launched \"Sea Life Matters,\" the first public education campaign about aquatic life welfare in Hong Kong",
+      "checked": "2026-12-30",
+      "seen": "page"
+    }
+  }
+}

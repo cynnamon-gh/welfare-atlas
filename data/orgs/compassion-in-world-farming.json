@@ -1,0 +1,47 @@
+{
+  "id": "compassion-in-world-farming",
+  "name": "Compassion in World Farming",
+  "summary": "A large farm animal charity. This page covers only its work on fish and octopus.",
+  "role": "charity",
+  "animals": [
+    "fish",
+    "octopus"
+  ],
+  "countries": [
+    "Europe"
+  ],
+  "work": [
+    "corporate",
+    "policy",
+    "research"
+  ],
+  "facts": [
+    {
+      "label": "Mixed grants not counted here",
+      "value": "Two more Coefficient Giving grants, about $7.2 million, paid for both fish work and ending cages. The split isn’t public",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "to support work on fish welfare and efforts to end the use of cages and crates for all farmed animal species in Europe",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    },
+    {
+      "label": "Connection",
+      "value": "Shrimp Welfare Project’s chief executive used to lead the aquatic animal team here",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/team",
+        "title": "Shrimp Welfare Project: Our Team",
+        "quote": "led the aquatic animal welfare programme and expert team at Compassion in World Farming International",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "How much it spends on fish each year"
+  ]
+}

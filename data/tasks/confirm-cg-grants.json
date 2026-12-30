@@ -1,0 +1,9 @@
+{
+  "id": "confirm-cg-grants",
+  "name": "Confirm the ten Coefficient Giving grants",
+  "kind": "Check facts",
+  "detail": "These came from search results because the site blocks automated visitors. A person needs to open the file and copy the exact rows.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "done",
+  "order": 5
+}

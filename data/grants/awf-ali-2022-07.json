@@ -1,0 +1,16 @@
+{
+  "id": "awf-ali-2022-07",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "aquatic-life-institute",
+  "amount_usd": 80000,
+  "date": "2022-07",
+  "purpose": "Current and future work of the Aquatic Animal Alliance",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+    "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+    "quote": "Build capacity and strengthen the effectiveness for the Aquatic Animal Alliance’s current and future work",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "aquatic-animal-alliance"
+}

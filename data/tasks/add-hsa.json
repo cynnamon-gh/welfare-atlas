@@ -1,0 +1,9 @@
+{
+  "id": "add-hsa",
+  "name": "Add the Humane Slaughter Association",
+  "kind": "New organization and its grants",
+  "detail": "Coefficient Giving’s archive lists about $3.1 million in fish and similar grants. Add the organization, each grant, and what came of the work.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "done",
+  "order": -1
+}

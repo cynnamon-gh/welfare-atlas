@@ -1,0 +1,16 @@
+{
+  "id": "cg-swp-2022-09",
+  "funder": "coefficient-giving",
+  "recipient": "shrimp-welfare-project",
+  "amount_usd": 300000,
+  "date": "2022-09",
+  "purpose": "General support",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Open Philanthropy recommended a grant of $300,000 to the Shrimp Welfare Project for general support.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

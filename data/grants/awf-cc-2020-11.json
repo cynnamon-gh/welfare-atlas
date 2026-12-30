@@ -1,0 +1,16 @@
+{
+  "id": "awf-cc-2020-11",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "crustacean-compassion",
+  "amount_usd": 25000,
+  "date": "2020-11",
+  "purpose": "Getting decapods included in UK animal welfare law",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/november-2020-animal-welfare-fund-grants",
+    "title": "EA Funds: November-December 2020 Animal Welfare Fund grants",
+    "quote": "most specifically through lobbying for their inclusion in animal welfare legislation",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "uk-decapod-protection"
+}

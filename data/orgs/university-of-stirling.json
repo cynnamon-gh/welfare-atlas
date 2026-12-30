@@ -1,0 +1,36 @@
+{
+  "id": "university-of-stirling",
+  "name": "University of Stirling",
+  "summary": "Its Institute of Aquaculture runs a large fish welfare research program in Asia.",
+  "role": "university",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "Thailand",
+    "Vietnam",
+    "Indonesia",
+    "United Kingdom"
+  ],
+  "work": [
+    "research",
+    "coalition"
+  ],
+  "facts": [
+    {
+      "label": "Where it sees the biggest chance to improve",
+      "value": "From harvest to slaughter",
+      "source": {
+        "url": "https://www.stir.ac.uk/news/2025/08/university-of-stirling-secures-2m-grant-for-aquaculture-welfare-project-in-asia/",
+        "title": "University of Stirling: £2m grant for aquaculture welfare project in Asia",
+        "quote": "we identified harvest through to slaughter as being critical points where practice could most effectively be improved",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Results of its two electrical stunning grants"
+  ]
+}

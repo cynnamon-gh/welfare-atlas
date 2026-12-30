@@ -1,0 +1,47 @@
+{
+  "id": "fair-fish",
+  "name": "fair-fish",
+  "summary": "Studies what fish need, runs a public database of species, and helps write welfare standards.",
+  "role": "charity",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "work": [
+    "research",
+    "certification",
+    "public education"
+  ],
+  "facts": [
+    {
+      "label": "Database",
+      "value": "Profiles what each species needs, for fish in farms and fish caught at sea",
+      "source": {
+        "url": "https://fair-fish.net/team/",
+        "title": "fair-fish: Team",
+        "quote": "creating and updating fishing method and species profiles, conducting literature reviews on welfare-related criteria",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Working with",
+      "value": "Friend of the Sea, the Centre of Marine Sciences, and the Fish Ethology and Welfare Group",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "fair-fish will develop the standards in partnership with the Centre of Marine Sciences (CCMAR), the Fish Ethology and Welfare Group, the DeMos Institute, and Friend of the Sea",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Total yearly budget",
+    "Other funders"
+  ]
+}

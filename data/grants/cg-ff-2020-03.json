@@ -1,0 +1,16 @@
+{
+  "id": "cg-ff-2020-03",
+  "funder": "coefficient-giving",
+  "recipient": "fair-fish",
+  "amount_usd": 630370,
+  "date": "2020-03",
+  "purpose": "General support, including more species in its database",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of €565,000 ($630,370 at the time of conversion) over two years to the fair-fish international association (FFI) for general support.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "awf-swp-2023-01",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "shrimp-welfare-project",
+  "amount_usd": 220638,
+  "date": "2023-01",
+  "purpose": "Reduce suffering of farmed shrimp in India and Southeast Asia",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+    "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+    "quote": "SWP works with stakeholders to reduce the suffering of farmed shrimps, with a focus on India and Southeast Asia",
+    "checked": "2026-12-30",
+    "seen": "page"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "awf-ali-2020-11",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "aquatic-life-institute",
+  "amount_usd": 50000,
+  "date": "2020-11",
+  "purpose": "Starting the Aquatic Animal Alliance",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/november-2020-animal-welfare-fund-grants",
+    "title": "EA Funds: November-December 2020 Animal Welfare Fund grants",
+    "quote": "Initial support for a promising new coalition working on farmed fish",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "aquatic-animal-alliance"
+}

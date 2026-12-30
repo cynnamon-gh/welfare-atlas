@@ -1,0 +1,17 @@
+{
+  "id": "cg-stir-2022-09",
+  "funder": "coefficient-giving",
+  "recipient": "university-of-stirling",
+  "amount_usd": 904610,
+  "date": "2022-09",
+  "purpose": "Fish welfare research in Thailand and Vietnam",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of £781,499 (approximately $904,610 at the time of conversion) over two years to the University of Stirling to support Professor Dave Little’s research on fish welfare, with a focus on farmed fish in Thailand and Vietnam.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "asia-fish-welfare-network"
+}

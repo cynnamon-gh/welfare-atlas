@@ -1,0 +1,76 @@
+{
+  "id": "canary-octopus-farm",
+  "name": "Stopping the Canary Islands octopus farm",
+  "org": "compassion-in-world-farming",
+  "animals": [
+    "octopus"
+  ],
+  "countries": [
+    "Spain"
+  ],
+  "summary": "A five-year campaign against a plan for the world’s first commercial octopus farm.",
+  "outcome": "worked",
+  "judged_by": "our reading",
+  "why": "The company withdrew its plan in July 2026. It blamed new environmental review rules, not the campaign. Many scientists and groups were involved, so this wasn’t one group’s win.",
+  "facts": [
+    {
+      "label": "Result",
+      "value": "The company withdrew its application",
+      "source": {
+        "url": "https://sentientmedia.org/octopuses-won-fight-against-factory-farming/",
+        "title": "Sentient: How Octopuses Won a Fight Against Factory Farming",
+        "quote": "had withdrawn its application to build the octopus farm",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "The company’s reason",
+      "value": "New requirements for environmental review",
+      "source": {
+        "url": "https://sentientmedia.org/octopuses-won-fight-against-factory-farming/",
+        "title": "Sentient: How Octopuses Won a Fight Against Factory Farming",
+        "quote": "Nueva Pescanova attributed the decision to new administrative requirements for environmental review",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Size of the plan",
+      "value": "About one million octopuses a year, according to campaigners",
+      "source": {
+        "url": "https://sentientmedia.org/octopuses-won-fight-against-factory-farming/",
+        "title": "Sentient: How Octopuses Won a Fight Against Factory Farming",
+        "quote": "would have housed roughly one million octopuses a year in tanks",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Compassion’s part",
+      "value": "Published the 2021 report that a leading scientist says helped turn the issue into a campaign",
+      "source": {
+        "url": "https://sentientmedia.org/octopuses-won-fight-against-factory-farming/",
+        "title": "Sentient: How Octopuses Won a Fight Against Factory Farming",
+        "quote": "Jacquet describes the Compassion in World Farming as a “catalyst” for turning the issue into a campaign",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Still open",
+      "value": "Campaigners still want laws against octopus farming, and an end to public funding for it",
+      "source": {
+        "url": "https://sentientmedia.org/octopuses-won-fight-against-factory-farming/",
+        "title": "Sentient: How Octopuses Won a Fight Against Factory Farming",
+        "quote": "Both Lara and Jacquet hope to see more focus on legislations that regulate octopus farming",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "What the campaign cost"
+  ]
+}

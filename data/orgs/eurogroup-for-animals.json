@@ -1,0 +1,36 @@
+{
+  "id": "eurogroup-for-animals",
+  "name": "Eurogroup for Animals",
+  "summary": "A Brussels group that pushes for EU animal welfare law. This page covers only its fish work.",
+  "role": "charity",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "European Union"
+  ],
+  "work": [
+    "policy",
+    "coalition",
+    "corporate"
+  ],
+  "facts": [
+    {
+      "label": "What the fish money pays for",
+      "value": "EU policy work, support for member groups, company work, and more research funding",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "continue and expand its EU-level political advocacy, its support of its member groups’ advocacy in member states, and its support for corporate reforms and increased research funding on fish welfare",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "How much it spends on fish each year",
+    "Current head of the fish program"
+  ]
+}

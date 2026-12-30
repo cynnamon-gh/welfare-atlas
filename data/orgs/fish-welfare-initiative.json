@@ -1,0 +1,134 @@
+{
+  "id": "fish-welfare-initiative",
+  "name": "Fish Welfare Initiative",
+  "summary": "Works with fish farmers in India to improve water quality, tests new ways to help farmed fish, and builds interest in China.",
+  "role": "charity",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "India",
+    "China"
+  ],
+  "work": [
+    "farmer support",
+    "research",
+    "policy"
+  ],
+  "facts": [
+    {
+      "label": "Spending in 2025",
+      "value": "About $710,000",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/strategy-2026",
+        "title": "Fish Welfare Initiative: 2026 budget (spreadsheet linked from its site)",
+        "quote": "2025 Estimated Spend 709984",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-budget-2026.xlsx"
+      },
+      "note": "It had budgeted $1,045,000."
+    },
+    {
+      "label": "Money still needed for 2027",
+      "value": "About $300,000, and about $2 million more for 2028 and 2029",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "we have a funding gap again of $300,000 for 2027, and about $2M for the following two years",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "Fish helped per dollar",
+      "value": "About 10, by its own estimate for its farm program. Its target is 20",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "It currently helps about 10 fishes per dollar, against our threshold of 20",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "Plans to 2029",
+      "value": "Grow the farm program, work in four countries, and have three new methods ready to scale",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "Be working in three Indian states and four countries",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    }
+  ],
+  "links": [
+    {
+      "to": "ambitious-impact",
+      "relation": "Launched through",
+      "source": {
+        "url": "https://www.ambitiousimpact.com/our-charities",
+        "title": "Ambitious Impact: Our charities",
+        "quote": "has previously recommended Fish Welfare Initiative (whose Alliance for Responsible Aquaculture improves the lives of an estimated 11 farmed fish per dollar)",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "unknown": [
+    "Full current team",
+    "Other funders"
+  ],
+  "budget": {
+    "period": "2026",
+    "expected_usd": 807107,
+    "listed_usd": 1068411,
+    "note": "The group added up $1,068,411 of plans, but expects to spend about $807,000, because it usually spends less than it plans. The bars show the plans.",
+    "source": {
+      "url": "https://www.fishwelfareinitiative.org/post/strategy-2026",
+      "title": "Fish Welfare Initiative: 2026 budget (spreadsheet linked from its site)",
+      "quote": "Total Annual Budget with Adjustment 807107",
+      "checked": "2026-12-30",
+      "seen": "file",
+      "file": "fwi-budget-2026.xlsx"
+    },
+    "parts": [
+      {
+        "label": "Research and development",
+        "amount_usd": 328389,
+        "campaign": "new-fish-interventions"
+      },
+      {
+        "label": "China",
+        "amount_usd": 216264,
+        "campaign": "china-fish-welfare"
+      },
+      {
+        "label": "Farm program in India",
+        "amount_usd": 179830,
+        "campaign": "india-farm-program"
+      },
+      {
+        "label": "Running the organization",
+        "amount_usd": 172150
+      },
+      {
+        "label": "Better slaughter methods",
+        "amount_usd": 96995,
+        "campaign": "new-fish-interventions"
+      },
+      {
+        "label": "Checking results",
+        "amount_usd": 45979
+      },
+      {
+        "label": "Policy",
+        "amount_usd": 28803
+      }
+    ]
+  }
+}

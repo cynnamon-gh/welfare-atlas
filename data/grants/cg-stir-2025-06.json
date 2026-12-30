@@ -1,0 +1,17 @@
+{
+  "id": "cg-stir-2025-06",
+  "funder": "coefficient-giving",
+  "recipient": "university-of-stirling",
+  "amount_usd": 2700795,
+  "date": "2025-06",
+  "purpose": "Fish welfare research in Thailand, Vietnam, and Indonesia",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of $2,700,795 over three years to the University of Stirling to support research on farmed fish welfare in Thailand, Vietnam, and Indonesia.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "asia-fish-welfare-network"
+}

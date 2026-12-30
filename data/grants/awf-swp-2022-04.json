@@ -1,0 +1,15 @@
+{
+  "id": "awf-swp-2022-04",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "shrimp-welfare-project",
+  "amount_usd": 45000,
+  "date": "2022-04",
+  "purpose": "Work with farmers in India and Vietnam",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/april-2022-animal-welfare-fund-grants",
+    "title": "EA Funds: March-April 2022 Animal Welfare Fund grants",
+    "quote": "Shrimp Welfare Project ($45,000): General support to work with farmers and the rest of the supply chain in India and Vietnam",
+    "checked": "2026-12-30",
+    "seen": "page"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "program-budgets",
+  "name": "Find what other campaigns cost to run",
+  "kind": "Add spending",
+  "detail": "Fish Welfare Initiative and Shrimp Welfare Project have figures. Look for the same for Aquatic Life Institute, Crustacean Compassion, and Planet For All Hong Kong, in annual reports, public budgets, or Animal Charity Evaluators’ reviews.",
+  "start_url": "https://www.ali.fish/impact",
+  "status": "open",
+  "order": 0
+}

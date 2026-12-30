@@ -1,0 +1,16 @@
+{
+  "id": "awf-swp-2026-q1",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "shrimp-welfare-project",
+  "amount_usd": 72000,
+  "date": "2026 Q1",
+  "purpose": "Research and direct work on shrimp welfare",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: grants database (CSV download)",
+    "quote": "Research and direct work on improving shrimp welfare,Shrimp Welfare Project,72000,2026 Q1",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "note": "The database also lists $72,000 in the same quarter for research on wild-caught shrimp. It may be the same grant, so it is counted once here."
+}

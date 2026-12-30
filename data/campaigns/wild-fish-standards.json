@@ -1,0 +1,65 @@
+{
+  "id": "wild-fish-standards",
+  "name": "Welfare rules for wild-caught fish",
+  "org": "fair-fish",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Studies how fish suffer when they are caught at sea, and writes rules for fishing boats.",
+  "outcome": "too early to say",
+  "judged_by": "our reading",
+  "why": "Five sets of rules are written, but they are still being tested on real boats.",
+  "facts": [
+    {
+      "label": "Rules written",
+      "value": "Five, one for each main fishing method they studied",
+      "source": {
+        "url": "https://friendofthesea.org/marine-conservation-projects-and-awareness/fish-welfare/",
+        "title": "Friend of the Sea: Fish Welfare Project",
+        "quote": "we developed five fish welfare certification standards, applicable to both artisanal fishing and large fleets globally, based on fishing methods",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "What a study in Portugal found",
+      "value": "After an hour out of the water, one species often showed no reactions",
+      "source": {
+        "url": "https://friendofthesea.org/new-report-fair-fish-project/",
+        "title": "Friend of the Sea: New report from the Fair Fish/catch project",
+        "quote": "After just an hour, the red porgies often showed no reactions",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Where it stands",
+      "value": "Testing the rules in the field",
+      "source": {
+        "url": "https://friendofthesea.org/marine-conservation-projects-and-awareness/fish-welfare/",
+        "title": "Friend of the Sea: Fish Welfare Project",
+        "quote": "In recent months, the project entered a critical validation phase.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Research phase",
+      "value": "Ended in 2025",
+      "source": {
+        "url": "https://fair-fish.net/online-shoal/",
+        "title": "fair-fish: Online Shoal",
+        "quote": "Our project Carefish/catch is coming to an end",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "How many boats are certified under the rules"
+  ]
+}

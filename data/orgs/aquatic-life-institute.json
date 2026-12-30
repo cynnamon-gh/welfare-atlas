@@ -1,0 +1,60 @@
+{
+  "id": "aquatic-life-institute",
+  "name": "Aquatic Life Institute",
+  "summary": "Pushes certifiers, companies, and governments to include aquatic animals in their rules.",
+  "role": "charity",
+  "animals": [
+    "fish",
+    "shrimp",
+    "octopus"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "work": [
+    "certification",
+    "policy",
+    "corporate",
+    "coalition"
+  ],
+  "facts": [
+    {
+      "label": "Coalition",
+      "value": "Runs the Aquatic Animal Alliance: more than 190 organizations in 75 countries",
+      "source": {
+        "url": "https://www.ali.fish/aquatic-animal-alliance",
+        "title": "Aquatic Life Institute: Aquatic Animal Alliance",
+        "quote": "a global coalition that now brings together more than 190 organizations across 75 countries",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Founded",
+      "value": "2019",
+      "source": {
+        "url": "https://www.ali.fish/blog/our-first-major-victory",
+        "title": "Aquatic Life Institute: Major Victory",
+        "quote": "In 2019, William founded Aquatic Life Institute (ALI)",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Legal status",
+      "value": "501(c)(3) nonprofit in the United States",
+      "source": {
+        "url": "https://www.ali.fish/team",
+        "title": "Aquatic Life Institute: Our Team",
+        "quote": "is a 501(c)(3) nonprofit organization (EIN: 87-3020380)",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Total yearly budget",
+    "Other funders"
+  ]
+}

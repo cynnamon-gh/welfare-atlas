@@ -1,0 +1,16 @@
+{
+  "id": "awf-cc-2021-q3",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "crustacean-compassion",
+  "amount_usd": 92000,
+  "date": "2021 Q3",
+  "purpose": "An investigation into how decapods are treated from sea to plate",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: grants database (CSV download)",
+    "quote": "\"Investigation into the sea-to-plate journey for decapod crustaceans, with outputs leveraged through a policy expert\",Crustacean Compassion,92000,2021 Q3,2021",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "uk-decapod-protection"
+}

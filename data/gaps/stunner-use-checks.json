@@ -1,0 +1,33 @@
+{
+  "id": "stunner-use-checks",
+  "name": "Independent checks that stunners are really being used",
+  "kind": "organization",
+  "animals": [
+    "shrimp"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Billions of shrimp are counted from promises. We found no outside group checking them.",
+  "reasoning": "The charity that gives out the machines also counts the results. It is open about this and is building a monitoring system. An independent check would make the numbers easier to trust. We may have missed one that exists.",
+  "would_fill": "An auditor, a certifier, or a research team",
+  "facts": [
+    {
+      "label": "Evidence",
+      "value": "Verified use is the part the charity says it is still strengthening",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/shrimpact",
+        "title": "Shrimp Welfare Project: (Shr)Impact",
+        "quote": "We are progressively strengthening the third category as our monitoring systems develop.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [
+    {
+      "to": "humane-slaughter-initiative",
+      "relation": "Shown by"
+    }
+  ]
+}

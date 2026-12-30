@@ -1,0 +1,30 @@
+{
+  "id": "simao-zacarias",
+  "name": "Simão Zacarias",
+  "links": [
+    {
+      "to": "university-of-stirling",
+      "relation": "Research coordinator, Asia fish welfare project",
+      "source": {
+        "url": "https://www.susaquastirling.net/asiafishwelfare",
+        "title": "University of Stirling: Improving Farmed Fish Welfare in Asia",
+        "quote": "Dr Simão Zacarias (Aquatic animal welfare expert) is the project Research Coodinator",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "label": "Known for",
+      "value": "Research on ending eyestalk cutting in shrimp hatcheries, which won a 2026 early career award",
+      "source": {
+        "url": "https://www.susaquastirling.net/blog/2026/9/18/early-career-impact-award-for-simo-zacarias",
+        "title": "University of Stirling: Early Career Impact Award",
+        "quote": "particularly his work on effect and alternatives for eyestalk ablation in shrimp hatcheries",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "awf-fwi-2021-11",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "fish-welfare-initiative",
+  "amount_usd": 170000,
+  "date": "2021-11",
+  "purpose": "About 40% of its 2022 budget, mostly for work with farms, companies, and government in India",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/november-2021-animal-welfare-fund-grants",
+    "title": "EA Funds: November-December 2021 Animal Welfare Fund grants",
+    "quote": "Funding ~40% of general operating budget for 2022, mostly to expand producer/corporate/policy work on fish in India.",
+    "checked": "2026-12-30",
+    "seen": "page"
+  }
+}

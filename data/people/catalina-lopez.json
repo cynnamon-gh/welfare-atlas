@@ -1,0 +1,18 @@
+{
+  "id": "catalina-lopez",
+  "name": "Catalina Lopez",
+  "links": [
+    {
+      "to": "aquatic-life-institute",
+      "relation": "Director of the Aquatic Animal Alliance",
+      "source": {
+        "url": "https://www.ali.fish/team",
+        "title": "Aquatic Life Institute: Our Team",
+        "quote": "Catalina Lopez Director of the Aquatic Animal Alliance",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": []
+}

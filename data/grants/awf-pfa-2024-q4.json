@@ -1,0 +1,16 @@
+{
+  "id": "awf-pfa-2024-q4",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "planet-for-all-hong-kong",
+  "amount_usd": 65000,
+  "date": "2024 Q4",
+  "purpose": "Hong Kong’s first aquatic animal welfare guide",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: grants database (CSV download)",
+    "quote": "Synergize with regional stakeholders.Enhance welfare standard via development of HK’s first aquatic animal welfare guide,Planet For All Hong Kong,65000,2024 Q4",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "hong-kong-aquatic-welfare"
+}

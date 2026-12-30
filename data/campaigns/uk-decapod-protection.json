@@ -1,0 +1,66 @@
+{
+  "id": "uk-decapod-protection",
+  "name": "Legal protection for crabs and lobsters in the UK",
+  "org": "crustacean-compassion",
+  "animals": [
+    "crab and lobster",
+    "shrimp"
+  ],
+  "countries": [
+    "United Kingdom"
+  ],
+  "summary": "A campaign to have decapods covered by UK animal law and to end live boiling.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "Decapods are now recognized in the Sentience Act, and the government has said live boiling is not acceptable. The main Animal Welfare Act still leaves them out.",
+  "facts": [
+    {
+      "label": "Sentience Act",
+      "value": "Decapods were included",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+        "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+        "quote": "having previously used funding from the Animal Welfare Fund to work with a policy expert to include decapod crustaceans in the Animal Welfare (Sentience) Act, a goal they achieved",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Live boiling",
+      "value": "In December 2025 the government said it is not acceptable and promised guidance",
+      "source": {
+        "url": "https://www.crustaceancompassion.org/single-post/from-a-boiling-alive-ban-to-a-push-for-full-legal-protection-2026-is-the-year-for-decapod-welfare",
+        "title": "Crustacean Compassion: 2026 is the year for decapod welfare",
+        "quote": "In December 2025, the Government confirmed that live boiling is not acceptable",
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    },
+    {
+      "label": "Still missing",
+      "value": "The Animal Welfare Act does not cover crustaceans",
+      "source": {
+        "url": "https://www.crustaceancompassion.org/single-post/from-a-boiling-alive-ban-to-a-push-for-full-legal-protection-2026-is-the-year-for-decapod-welfare",
+        "title": "Crustacean Compassion: 2026 is the year for decapod welfare",
+        "quote": "an Animal Welfare Act that still excludes crustaceans",
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    },
+    {
+      "label": "Missed target",
+      "value": "The group did not reach its 2025 goal",
+      "source": {
+        "url": "https://www.crustaceancompassion.org/single-post/2025-a-year-of-crustacean-compassion-in-action",
+        "title": "Crustacean Compassion: 2025 in action",
+        "quote": "We’re disappointed that we didn’t make our 2025 ambition",
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Whether the promised guidance has been published"
+  ]
+}

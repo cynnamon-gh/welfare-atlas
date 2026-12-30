@@ -1,0 +1,45 @@
+{
+  "id": "ambitious-impact",
+  "name": "Ambitious Impact",
+  "summary": "Trains founders and launches new charities. It was formerly called Charity Entrepreneurship.",
+  "role": "incubator",
+  "animals": [
+    "fish",
+    "shrimp"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "work": [
+    "incubation"
+  ],
+  "facts": [
+    {
+      "label": "Charities launched",
+      "value": "More than 70, across all causes",
+      "source": {
+        "url": "https://www.ambitiousimpact.com/our-charities",
+        "title": "Ambitious Impact: Our charities",
+        "quote": "70+ charities incubated",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Money for starting animal charities",
+      "value": "About $2.6 million from Coefficient Giving in four grants, 2020 to 2024. It covers all farm animals, so it is not in the grant totals here",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "to Ambitious Impact to support the creation of new animal welfare charities",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Seed money given to each aquatic charity"
+  ]
+}

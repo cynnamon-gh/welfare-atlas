@@ -1,0 +1,80 @@
+{
+  "id": "humane-slaughter-research",
+  "name": "Better ways to kill fish, crabs, and octopus",
+  "org": "humane-slaughter-association",
+  "animals": [
+    "fish",
+    "crab and lobster",
+    "octopus"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Paid three research teams to develop stunning methods that could work at industrial scale.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "The fish project reached real use: a very large tilapia producer now stuns fish at its main plants. We found no results from the crab and lobster team or the octopus and squid team.",
+  "facts": [
+    {
+      "label": "Money awarded",
+      "value": "£1.93 million to three teams in 2020",
+      "source": {
+        "url": "https://thefishsite.com/articles/killer-funding-hsa-delivers-record-welfare-at-slaughter-awards",
+        "title": "The Fish Site: HSA delivers record welfare at slaughter awards",
+        "quote": "The Humane Slaughter Association has awarded £1.93 million for R&D projects",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "What came of the fish project",
+      "value": "Regal Springs, a tilapia producer, installed stunners at its main plants in Mexico and Honduras",
+      "source": {
+        "url": "https://aceaquatec.com/news-and-resources/news/tilapia-giant-adopts-humane-stunning-global-operations",
+        "title": "Ace Aquatec: Tilapia giant adopts humane stunning",
+        "quote": "has now introduced the high welfare solution into its main processing facilities in Mexico and Honduras",
+        "checked": "2026-12-30",
+        "seen": "page"
+      },
+      "note": "Reported by the company that makes the stunner."
+    },
+    {
+      "label": "How they are linked",
+      "value": "The stunner maker had a £1 million award from the association",
+      "source": {
+        "url": "https://aceaquatec.com/news-and-resources/news/tilapia-giant-adopts-humane-stunning-global-operations",
+        "title": "Ace Aquatec: Tilapia giant adopts humane stunning",
+        "quote": "after a £1m award from the Humane Slaughter Association to provide pilot stunning equipment to farms",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Crabs and lobsters",
+      "value": "Planned to take four years",
+      "source": {
+        "url": "https://thefishsite.com/articles/killer-funding-hsa-delivers-record-welfare-at-slaughter-awards",
+        "title": "The Fish Site: HSA delivers record welfare at slaughter awards",
+        "quote": "expected to take four years to complete",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Octopus and squid",
+      "value": "Planned to take five years",
+      "source": {
+        "url": "https://thefishsite.com/articles/killer-funding-hsa-delivers-record-welfare-at-slaughter-awards",
+        "title": "The Fish Site: HSA delivers record welfare at slaughter awards",
+        "quote": "expected to take five years to complete",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Results for crabs, lobsters, octopus, and squid",
+    "How many fish are now stunned this way"
+  ]
+}

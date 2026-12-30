@@ -1,0 +1,17 @@
+{
+  "id": "cg-ff-2021-11",
+  "funder": "coefficient-giving",
+  "recipient": "fair-fish",
+  "amount_usd": 2672830,
+  "date": "2021-11",
+  "purpose": "Write the first welfare standards for wild-caught fish, over four years",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of €2,300,000 ($2,672,830 at the time of conversion) over four years to the fair-fish international association (fair-fish) to support research for and the implementation of the world’s first welfare certification standards for wild-caught fish.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "wild-fish-standards"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "cg-ff-2022-05",
+  "funder": "coefficient-giving",
+  "recipient": "fair-fish",
+  "amount_usd": 690000,
+  "date": "2022-05",
+  "purpose": "General support",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of $690,000 over 2.5 years to the fair-fish international association (fair-fish) for general support.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

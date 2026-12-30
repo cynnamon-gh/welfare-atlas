@@ -1,0 +1,17 @@
+{
+  "id": "cg-ali-2024-11",
+  "funder": "coefficient-giving",
+  "recipient": "aquatic-life-institute",
+  "amount_usd": 114420,
+  "date": "2024-11",
+  "purpose": "Rate the welfare standards of fish certifiers, over two years",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Open Philanthropy recommended a grant of $114,420 over two years to the Aquatic Life Institute to support its work to evaluate the welfare standards used by fish sustainability certifiers, as well as collaborate with certifiers on welfare improvements.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "certifier-benchmark"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "awf-pfa-2023-q3",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "planet-for-all-hong-kong",
+  "amount_usd": 50000,
+  "date": "2023 Q3",
+  "purpose": "A salary to keep working on government fish farming standards",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: grants database (CSV download)",
+    "quote": "One-year salary to continue  driving changes in government’s aquaculture standards,Planet for All Hong Kong,50000,2023 Q3",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "hong-kong-aquatic-welfare",
+  "note": "A payout page dates this grant February 2024."
+}

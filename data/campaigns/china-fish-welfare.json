@@ -1,0 +1,112 @@
+{
+  "id": "china-fish-welfare",
+  "name": "Building interest in fish welfare in China",
+  "org": "fish-welfare-initiative",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "China"
+  ],
+  "summary": "Works with Chinese industry groups and researchers to gather evidence and get fish farms interested in welfare.",
+  "outcome": "too early to say",
+  "judged_by": "our reading",
+  "why": "It has produced an industry report and events. We found no evidence yet of a change on farms, and the group plans to rethink its approach in 2027.",
+  "facts": [
+    {
+      "label": "What the 2026 money was for",
+      "value": "A field study, an industry report, and events",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/strategy-2026",
+        "title": "Fish Welfare Initiative: 2026 budget (spreadsheet linked from its site)",
+        "quote": "Specific activities include a field study, an industry report, and events hosted.",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-budget-2026.xlsx"
+      }
+    },
+    {
+      "label": "Industry report",
+      "value": "Co-published a 2026 report that the group calls China’s first on fish welfare, and co-hosted a forum in Qingdao",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "we co-published China's first industry report on fish welfare with our partner ICCAW, and co-hosted an aquatic animal welfare forum in Qingdao",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "What comes next",
+      "value": "Continues for now. A new country director will help set a strategy in 2027",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "We'll also continue our current work in China, though we'll be revisiting our strategy there in 2027.",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "The group’s own doubt",
+      "value": "It can’t yet tell how much this will help fish",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "we do not yet have a good way of knowing how much it will ultimately help fishes",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    }
+  ],
+  "spending": [
+    {
+      "amount_usd": 216264,
+      "period": "2026",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/strategy-2026",
+        "title": "Fish Welfare Initiative: 2026 budget (spreadsheet linked from its site)",
+        "quote": "China 216264",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-budget-2026.xlsx"
+      }
+    },
+    {
+      "amount_usd": 42000,
+      "period": "2024",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1bbNlTFpH6vAHjDwwlU1As5WC7gileDL43FwykPoOKBU/edit?gid=750427486",
+        "title": "Fish Welfare Initiative: 2024 budget (spreadsheet)",
+        "quote": "China$42,000",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "amount_usd": 123880,
+      "period": "2023",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1XCvKNF8Jt2XoZK-dqui2Y2qtmawxnOP6y2NPp8s5uk8/edit?gid=0",
+        "title": "Fish Welfare Initiative: 2023 budget (spreadsheet)",
+        "quote": "China$123,880",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Results of the field study",
+    "How much was actually spent"
+  ]
+}

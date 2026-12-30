@@ -1,0 +1,16 @@
+{
+  "id": "cg-ff-2024-02",
+  "funder": "coefficient-giving",
+  "recipient": "fair-fish",
+  "amount_usd": 112058,
+  "date": "2024-02",
+  "purpose": "Its database of what each fish species needs",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of €102,140 (approximately $112,058 at the time of conversion) to the fair-fish international association (fair-fish) to support its fair-fish database, which hosts technical welfare information on a variety of fish species.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

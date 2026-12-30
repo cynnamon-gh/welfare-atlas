@@ -1,0 +1,90 @@
+{
+  "id": "humane-slaughter-initiative",
+  "name": "Humane Slaughter Initiative",
+  "org": "shrimp-welfare-project",
+  "animals": [
+    "shrimp"
+  ],
+  "countries": [
+    "Vietnam",
+    "Honduras",
+    "India",
+    "Indonesia",
+    "Ecuador",
+    "Sri Lanka",
+    "Venezuela",
+    "Thailand",
+    "Nigeria"
+  ],
+  "started": "",
+  "summary": "Shrimp farms get free electrical stunners if they promise to stun a set amount each year.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "Producers are signing up and most machines are installed. But the headline number is a projection, and the charity says it is still building up its checks on actual use.",
+  "facts": [
+    {
+      "label": "Agreements signed",
+      "value": "37, across 9 countries",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/shrimpact",
+        "title": "Shrimp Welfare Project: (Shr)Impact",
+        "quote": "we have signed 37 corporate agreements to provide stunners to shrimp producers across 9 countries in Asia, Latin America, and Africa",
+        "checked": "2026-12-30",
+        "seen": "page"
+      },
+      "note": "Ambitious Impact’s site says 36, probably because it is older."
+    },
+    {
+      "label": "Stunners installed",
+      "value": "24",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/shrimpact",
+        "title": "Shrimp Welfare Project: (Shr)Impact",
+        "quote": "24 stunners have been installed and commissioned",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Shrimp covered each year",
+      "value": "A projected 6.4 billion (range 4.5 to 9 billion)",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/shrimpact",
+        "title": "Shrimp Welfare Project: (Shr)Impact",
+        "quote": "6,400,000,000 Between 4,500,000,000 - 9,000,000,000",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "What that number means",
+      "value": "It counts promises, not shrimp already stunned",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/shrimpact",
+        "title": "Shrimp Welfare Project: (Shr)Impact",
+        "quote": "The figure is a projection based on signed commitments — not a count of shrimp that have already been stunned.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "How many shrimp have actually been stunned"
+  ],
+  "spending": [
+    {
+      "amount_usd": 613210.65,
+      "period": "One year (compared with 2024 results)",
+      "reported_by": "Animal Charity Evaluators",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1ZMSPjCga107ObiFOG1y7PlHeM_7r60b95wgGuRRUDiE/edit?gid=0",
+        "title": "Animal Charity Evaluators: Shrimp Welfare Project cost-effectiveness analysis, 2025 (spreadsheet)",
+        "quote": "Program 1: Humane Slaughter Initiative expenditures annually (USD)$613,210.65",
+        "checked": "2026-12-30",
+        "seen": "page"
+      },
+      "note": "About $1.5 million once overhead and future follow-up on the stunners are added."
+    }
+  ]
+}

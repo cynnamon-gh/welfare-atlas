@@ -1,0 +1,15 @@
+{
+  "id": "awf-cc-2023-q3",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "crustacean-compassion",
+  "amount_usd": 2171,
+  "date": "2023 Q3",
+  "purpose": "Attending a conference",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: grants database (CSV download)",
+    "quote": "Funding to attend Effective Animal Advocacy Coordination Forum,Crustacean Compassion,2171,2023 Q3",
+    "checked": "2026-12-30",
+    "seen": "page"
+  }
+}

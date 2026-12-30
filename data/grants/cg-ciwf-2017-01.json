@@ -1,0 +1,16 @@
+{
+  "id": "cg-ciwf-2017-01",
+  "funder": "coefficient-giving",
+  "recipient": "compassion-in-world-farming",
+  "amount_usd": 1026253,
+  "date": "2017-01",
+  "purpose": "Start a fish welfare team for company, research, and policy work in Europe",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended two grants totaling £805,000 ($1,026,253 at the time of conversion) to Compassion in World Farming (Compassion) to advance fish welfare in Europe.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

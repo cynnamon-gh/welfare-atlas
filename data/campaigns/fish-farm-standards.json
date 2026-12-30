@@ -1,0 +1,44 @@
+{
+  "id": "fish-farm-standards",
+  "name": "Welfare rules for certified fish farms",
+  "org": "fair-fish",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Worked with the certifier Friend of the Sea to write welfare rules for farmed fish, species by species.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "The rules exist for 24 species. We found no count of farms certified under them, so we can’t tell how many fish are better off.",
+  "facts": [
+    {
+      "label": "Rules written",
+      "value": "24, each for one species, with a guide for auditors",
+      "source": {
+        "url": "https://friendofthesea.org/marine-conservation-projects-and-awareness/fish-welfare/",
+        "title": "Friend of the Sea: Fish Welfare Project",
+        "quote": "24 species-specific fish welfare standards",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "The plan",
+      "value": "Check about half of the certifier’s farms, then turn what they found into rules",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "to assess fish welfare at approximately 50% of all FOS-certified farms",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "How many farms are certified under the rules"
+  ]
+}

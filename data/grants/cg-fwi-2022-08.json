@@ -1,0 +1,16 @@
+{
+  "id": "cg-fwi-2022-08",
+  "funder": "coefficient-giving",
+  "recipient": "fish-welfare-initiative",
+  "amount_usd": 250000,
+  "date": "2022-08",
+  "purpose": "Farmed fish welfare in Asia, mainly India, over two years",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Open Philanthropy recommended a grant of $250,000 over two years to the Fish Welfare Initiative to support their work on improving farmed fish welfare in Asia, primarily in India.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

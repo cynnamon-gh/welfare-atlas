@@ -1,0 +1,16 @@
+{
+  "id": "awf-ali-2022-04",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "aquatic-life-institute",
+  "amount_usd": 80000,
+  "date": "2022-04",
+  "purpose": "Staff salaries at the Aquatic Animal Alliance",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/april-2022-animal-welfare-fund-grants",
+    "title": "EA Funds: March-April 2022 Animal Welfare Fund grants",
+    "quote": "Aquatic Life Institute ($80,000): Salaries for current staff at the Aquatic Animal Alliance.",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "aquatic-animal-alliance"
+}

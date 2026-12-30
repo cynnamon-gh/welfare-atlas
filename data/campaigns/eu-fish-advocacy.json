@@ -1,0 +1,66 @@
+{
+  "id": "eu-fish-advocacy",
+  "name": "EU fish welfare advocacy",
+  "org": "eurogroup-for-animals",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "European Union"
+  ],
+  "summary": "Pushes for EU rules on how farmed fish are kept, moved, and killed.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "EU guidelines on fish welfare were agreed in 2020 with the group’s help, but they are advice, not law. We found no detailed EU law for farmed fish yet.",
+  "facts": [
+    {
+      "label": "Guidelines",
+      "value": "Adopted unanimously in 2020, on water quality and handling",
+      "source": {
+        "url": "https://www.eureporter.co/frontpage/2020/06/24/fishwelfareguidelines-promise-higher-welfare-for-millions-of-fish/",
+        "title": "EU Reporter: Fish welfare guidelines",
+        "quote": "Adopted unanimously by the EU Platform on Animal Welfare, the guidelines were developed by a working group led by Greece",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "The group’s part",
+      "value": "One of several groups involved",
+      "source": {
+        "url": "https://www.eureporter.co/frontpage/2020/06/24/fishwelfareguidelines-promise-higher-welfare-for-millions-of-fish/",
+        "title": "EU Reporter: Fish welfare guidelines",
+        "quote": "proud to have been able to play our part in the creation of these landmark guidelines",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Law today",
+      "value": "EU rules have no specific requirements for fish welfare, according to the group",
+      "source": {
+        "url": "https://www.eurogroupforanimals.org/what-we-do/areas-of-concern/fish-farming",
+        "title": "Eurogroup for Animals: Fish farming",
+        "quote": null,
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    },
+    {
+      "label": "Next step",
+      "value": "The European Commission says it will do more on farmed aquatic animals, but gave no timeline, according to the group",
+      "source": {
+        "url": "https://www.eurogroupforanimals.org/news/eu-vision-2040-step-towards-protection-aquatic-animals",
+        "title": "Eurogroup for Animals: EU Vision 2040",
+        "quote": null,
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Whether farms follow the guidelines",
+    "Whether the EU’s next welfare law will cover fish"
+  ]
+}

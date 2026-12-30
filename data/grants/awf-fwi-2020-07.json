@@ -1,0 +1,15 @@
+{
+  "id": "awf-fwi-2020-07",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "fish-welfare-initiative",
+  "amount_usd": 30000,
+  "date": "2020-07",
+  "purpose": "Support for a new group",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/july-2020-animal-welfare-fund-grants",
+    "title": "EA Funds: July 2020 Animal Welfare Fund grants",
+    "quote": "Fish Welfare Initiative: $30,000",
+    "checked": "2026-12-30",
+    "seen": "page"
+  }
+}

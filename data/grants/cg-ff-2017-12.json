@@ -1,0 +1,17 @@
+{
+  "id": "cg-ff-2017-12",
+  "funder": "coefficient-giving",
+  "recipient": "fair-fish",
+  "amount_usd": 453841,
+  "date": "2017-12",
+  "purpose": "Check welfare on certified fish farms and write welfare rules for them",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of €375,000 ($453,841 at the time of conversion) over two years to the fair-fish international association (FFI) for a farmed fish welfare assessment and standards project.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "fish-farm-standards"
+}

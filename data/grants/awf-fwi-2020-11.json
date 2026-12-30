@@ -1,0 +1,15 @@
+{
+  "id": "awf-fwi-2020-11",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "fish-welfare-initiative",
+  "amount_usd": 65000,
+  "date": "2020-11",
+  "purpose": "Fish welfare policy in India",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/payouts/november-2020-animal-welfare-fund-grants",
+    "title": "EA Funds: November-December 2020 Animal Welfare Fund grants",
+    "quote": "Securing improvements to fish welfare policy in India",
+    "checked": "2026-12-30",
+    "seen": "page"
+  }
+}

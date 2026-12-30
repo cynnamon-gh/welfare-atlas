@@ -1,0 +1,16 @@
+{
+  "id": "cg-ciwf-2024-04",
+  "funder": "coefficient-giving",
+  "recipient": "compassion-in-world-farming",
+  "amount_usd": 1504198,
+  "date": "2024-04",
+  "purpose": "Its work on farmed fish, over two years",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended two grants totaling £1,195,001 (approximately $1,504,198 at the time of conversion) over two years to Compassion in World Farming to support its work on farmed fish welfare.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

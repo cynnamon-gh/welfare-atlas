@@ -1,0 +1,67 @@
+{
+  "id": "asia-fish-welfare-network",
+  "name": "Asia Fish Welfare Network",
+  "org": "university-of-stirling",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "Thailand",
+    "Vietnam",
+    "Indonesia"
+  ],
+  "summary": "Funds and trains local researchers to find better ways to farm and kill fish.",
+  "outcome": "too early to say",
+  "judged_by": "our reading",
+  "why": "It has produced research and trained people, which was the plan. We found no farms or slaughterhouses that have changed because of it yet.",
+  "facts": [
+    {
+      "label": "Studies funded",
+      "value": "15 in the first round, 2022 to 2025",
+      "source": {
+        "url": "https://www.susaquastirling.net/asiafishwelfare",
+        "title": "University of Stirling: Improving Farmed Fish Welfare in Asia",
+        "quote": "the first project funded fifteen collaborative research projects",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Killing tilapia",
+      "value": "Of six methods tested in Thailand, a bolt pistol looked most promising",
+      "source": {
+        "url": "https://www.susaquastirling.net/welfare-news/2026/3/31/research-publication-tilapia-stunning-techniques",
+        "title": "University of Stirling: Tilapia stunning techniques",
+        "quote": "a bolt pistol offers the greatest potential for improvements",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Stunning pangasius catfish",
+      "value": "A test electric stunner in Vietnam showed no significant difference in stress from traditional methods",
+      "source": {
+        "url": "https://www.susaquastirling.net/welfare-news/2026/5/20/fresh-studio-share-stunning-results",
+        "title": "University of Stirling: Fresh Studio share stunning results",
+        "quote": "While this did not show a significant difference between traditional methods and electric stunning, it did highlight the impact of poor handling prior to slaughter",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "What comes next",
+      "value": "A second phase, now including Indonesia, until 2028",
+      "source": {
+        "url": "https://www.susaquastirling.net/asiafishwelfare",
+        "title": "University of Stirling: Improving Farmed Fish Welfare in Asia",
+        "quote": "project runs from 2025 to 2028",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Whether any farm or slaughterhouse has adopted the findings"
+  ]
+}

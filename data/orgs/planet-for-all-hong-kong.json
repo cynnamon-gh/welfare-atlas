@@ -1,0 +1,60 @@
+{
+  "id": "planet-for-all-hong-kong",
+  "name": "Planet For All Hong Kong",
+  "summary": "Campaigns in Hong Kong for farmed animals, including fish and cage-free hens.",
+  "role": "charity",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "Hong Kong"
+  ],
+  "work": [
+    "public education",
+    "policy",
+    "corporate"
+  ],
+  "facts": [
+    {
+      "label": "Type of organization",
+      "value": "A non-profit animal protection organization based in Hong Kong",
+      "source": {
+        "url": "https://www.greenqueen.com.hk/planet-for-all-dairy-free-education-campaign-hong-kong/",
+        "title": "Green Queen: Planet for All Launches the First Dairy-Free Public Education Campaign in Hong Kong",
+        "quote": null,
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    },
+    {
+      "label": "Funder's concern in 2022",
+      "value": "Aquatic work might distract from its cage-free work for chickens. The funder said hiring someone new for the full-time role partly eased this",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+        "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+        "quote": "we did have concerns that the additional focus may distract from their very important work on chicken cage-free reforms",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Cage-free work",
+      "value": "The EA Animal Welfare Fund lists $65,000 in the third quarter of 2024 for a cage-free campaigner",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/api/grants",
+        "title": "EA Funds: grants database (CSV download)",
+        "quote": "1-year funding for a campaigner to execute Cage Free HK campaign partnering with Corporations and promote 'Good Egg Award',Planet for All Hong Kong,65000,2024 Q3",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Year founded",
+    "Current team and leaders",
+    "Total yearly budget",
+    "Whether the aquatic animal welfare guide has been published",
+    "What the group says about its own aquatic work: its website could not be opened for this record"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "awf-swp-2025-q4",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "shrimp-welfare-project",
+  "amount_usd": 150000,
+  "date": "2025 Q4",
+  "purpose": "Removing sludge from shrimp ponds in India, and exploring projects elsewhere",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: grants database (CSV download)",
+    "quote": "\"1-year budget for sludge removal of shrimp ponds in India, and further exploratory projects with farms in LMICs\",Shrimp Welfare Project,150000,2025 Q4",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "india-shrimp-farming",
+  "note": "Part of this grant is for exploring projects on farms in other countries."
+}

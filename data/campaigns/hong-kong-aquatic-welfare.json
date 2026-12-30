@@ -1,0 +1,68 @@
+{
+  "id": "hong-kong-aquatic-welfare",
+  "name": "Sea Life Matters and fish farming work in Hong Kong",
+  "org": "planet-for-all-hong-kong",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "Hong Kong"
+  ],
+  "summary": "Planet For All Hong Kong set out to get the public, companies, and the government to consider the welfare of aquatic animals.",
+  "outcome": "too early to say",
+  "judged_by": "our reading",
+  "why": "The funder reports a public campaign, business partners, and a government meeting in the first year, in an area it calls very neglected. We found no evidence yet of a changed rule, company policy, or farm practice, but we could not open the group's own website.",
+  "facts": [
+    {
+      "label": "Public reach",
+      "value": "About 1,000 people, more than 30 online influencers, and over 10 restaurants and retailers, as reported by the funder",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+        "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+        "quote": "engaging with about 1,000 citizens, partnering with more than 30 online influencers, and collaborating with over 10 restaurants and retailers",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Fish farming areas",
+      "value": "Found a possible campaign on Hong Kong's \"Fish Culture Zones\" and met fish farmers",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+        "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+        "quote": "identified supportive stakeholders and a local campaign opportunity regarding \"Fish Culture Zones,\" building rapport with local marine conservation organizations and meeting with modern fish farmers",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Government",
+      "value": "Met the Hong Kong government's Aquaculture Division",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+        "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+        "quote": "met with the Aquaculture Division of the Hong Kong government",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Why the funder backed it",
+      "value": "High fish consumption and very little existing work",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+        "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+        "quote": "Hong Kong is a high-priority region with high fish consumption, and the work is very neglected.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Whether any government standard, company policy, or farm practice changed",
+    "Whether the campaign is still running",
+    "Who counted the public reach figures, and how",
+    "Whether it covers shrimp, crabs, or other aquatic animals as well as fish"
+  ]
+}

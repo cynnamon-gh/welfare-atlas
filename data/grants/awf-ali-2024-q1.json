@@ -1,0 +1,16 @@
+{
+  "id": "awf-ali-2024-q1",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "aquatic-life-institute",
+  "amount_usd": 180000,
+  "date": "2024 Q1",
+  "purpose": "Running costs for the Aquatic Animal Alliance",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: grants database (CSV download)",
+    "quote": "12 months of operational funding to build capacity and strengthen the global impact of the Aquatic Animal Alliance,Aquatic Life Institute,180000,2024 Q1",
+    "checked": "2026-12-30",
+    "seen": "page"
+  },
+  "campaign": "aquatic-animal-alliance"
+}

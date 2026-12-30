@@ -1,0 +1,17 @@
+{
+  "id": "cg-hsa-2017-06",
+  "funder": "coefficient-giving",
+  "recipient": "humane-slaughter-association",
+  "amount_usd": 2528678,
+  "date": "2017-06",
+  "purpose": "Research on fish, crabs, lobsters, octopus, and squid",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of £1,999,137 ($2,528,678 at time of conversion) to the Humane Slaughter Association (HSA) to support research to improve the welfare of farmed fish, decapod crustaceans (crabs, lobsters), and/or coleoid cephalopods (cuttlefish, octopus, squid).",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "humane-slaughter-research"
+}

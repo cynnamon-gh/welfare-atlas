@@ -1,0 +1,18 @@
+{
+  "id": "dave-little",
+  "name": "Dave Little",
+  "links": [
+    {
+      "to": "university-of-stirling",
+      "relation": "Professor, leads the Asia fish welfare project",
+      "source": {
+        "url": "https://www.susaquastirling.net/asiafishwelfare",
+        "title": "University of Stirling: Improving Farmed Fish Welfare in Asia",
+        "quote": "The project is led by Professor Dave Little",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": []
+}

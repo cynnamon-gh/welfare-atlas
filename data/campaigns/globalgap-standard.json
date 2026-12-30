@@ -1,0 +1,79 @@
+{
+  "id": "globalgap-standard",
+  "name": "GLOBALG.A.P. aquaculture standard",
+  "org": "aquatic-life-institute",
+  "animals": [
+    "fish",
+    "shrimp"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Animal groups gave one large certifier joint feedback on its draft rules for fish and shrimp farms.",
+  "outcome": "worked",
+  "judged_by": "the organization itself",
+  "why": "The certifier changed its rules within months. It was also being paid by a large funder to work on welfare rules at the time, so the coalition may not be the only reason. Rules on paper are not proof of change on farms.",
+  "facts": [
+    {
+      "label": "What changed",
+      "value": "New rules on enrichment and staff training, plus limits on eyestalk cutting in shrimp",
+      "source": {
+        "url": "https://www.ali.fish/blog/our-first-major-victory",
+        "title": "Aquatic Life Institute: Major Victory",
+        "quote": "A requirement that larvae originate from shrimp females without eyestalk ablation, beginning in September 2023.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Animals covered",
+      "value": "About 2 billion a year, by the group’s estimate",
+      "source": {
+        "url": "https://www.ali.fish/blog/our-first-major-victory",
+        "title": "Aquatic Life Institute: Major Victory",
+        "quote": "This means approximately two billion aquatic animals each year will live improved lives.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Groups involved at the start",
+      "value": "Animal Equality, Compassion in World Farming, Dyrevernalliansen, Fish Welfare Initiative, The Humane League, and Mercy for Animals",
+      "source": {
+        "url": "https://www.ali.fish/blog/our-first-major-victory",
+        "title": "Aquatic Life Institute: Major Victory",
+        "quote": "Animal Equality, Compassion in World Farming, Dyrevernalliansen, Fish Welfare Initiative, The Humane League, and Mercy for Animals",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Another possible cause",
+      "value": "In November 2020, Coefficient Giving gave the certifier $61,667 to develop an animal welfare add-on for its fish farm standard",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "to GLOBALG.A.P. to support the development of an animal welfare add-on module for its Aquaculture Standard, in collaboration with RSPCA Assured",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    }
+  ],
+  "links": [
+    {
+      "to": "fish-welfare-initiative",
+      "relation": "Took part in the first call",
+      "source": {
+        "url": "https://www.ali.fish/blog/our-first-major-victory",
+        "title": "Aquatic Life Institute: Major Victory",
+        "quote": "ALI organized the first Alliance call between animal nonprofits Animal Equality, Compassion in World Farming, Dyrevernalliansen, Fish Welfare Initiative",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "unknown": [
+    "Whether farms followed the new rules"
+  ]
+}

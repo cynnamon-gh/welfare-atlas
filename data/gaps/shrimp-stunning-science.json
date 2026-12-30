@@ -1,0 +1,57 @@
+{
+  "id": "shrimp-stunning-science",
+  "name": "More basic research on stunning shrimp",
+  "kind": "funding",
+  "animals": [
+    "shrimp"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Stunners are spreading faster than the science on how to use them best.",
+  "reasoning": "If settings are wrong, the machines may not spare shrimp pain. A small amount of research could improve a program that covers billions of animals. Some work has begun: a 2025 study compares ice slurry with electrical stunning on a small scale.",
+  "would_fill": "A funder or a university lab",
+  "facts": [
+    {
+      "label": "Evidence",
+      "value": "Probably no more than $750,000 has ever been spent studying shrimp stunning",
+      "source": {
+        "url": "https://rpstrategicanimalinsights.substack.com/p/why-we-think-welfare-science-is-now",
+        "title": "Rethink Priorities: Why we think welfare science is now the top marginal funding opportunity",
+        "quote": null,
+        "checked": "2026-12-30",
+        "seen": "search"
+      },
+      "note": "Rethink Priorities is quoting an estimate that was not yet published."
+    },
+    {
+      "label": "Already under way",
+      "value": "A $117,000 grant in 2025 for a study of ice slurry on shrimp farms in India",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/january-to-march-2025-animal-welfare-fund-grants",
+        "title": "EA Funds: January to March 2025 Animal Welfare Fund grants",
+        "quote": "The Center for Responsible Seafood ($117,000): Research & pilot program on humane chill-killing at Indian shrimp farms to inform global certification standards",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Related money",
+      "value": "$2.5 million in 2017 for research on fish, crabs, lobsters, octopus, and squid. The funder’s summary does not mention shrimp",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "to support research to improve the welfare of farmed fish, decapod crustaceans (crabs, lobsters), and/or coleoid cephalopods (cuttlefish, octopus, squid)",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    }
+  ],
+  "links": [
+    {
+      "to": "humane-slaughter-initiative",
+      "relation": "Matters for"
+    }
+  ]
+}

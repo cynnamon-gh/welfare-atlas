@@ -1,0 +1,35 @@
+{
+  "id": "crustacean-compassion",
+  "name": "Crustacean Compassion",
+  "summary": "Campaigns for UK law and company policies to protect crabs, lobsters, prawns, and other decapods.",
+  "role": "charity",
+  "animals": [
+    "crab and lobster",
+    "shrimp"
+  ],
+  "countries": [
+    "United Kingdom"
+  ],
+  "work": [
+    "policy",
+    "corporate"
+  ],
+  "facts": [
+    {
+      "label": "Niche in 2022",
+      "value": "The only group doing policy work on crustaceans, according to its funder",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+        "title": "EA Funds: May 2022 to March 2024 Animal Welfare Fund grants",
+        "quote": "At the time of the grant, Crustacean Compassion was the only group doing policy work on crustaceans",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Total yearly budget",
+    "Full current team"
+  ]
+}

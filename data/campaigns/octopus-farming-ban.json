@@ -1,0 +1,70 @@
+{
+  "id": "octopus-farming-ban",
+  "name": "Ban octopus farming before it starts",
+  "org": "aquatic-life-institute",
+  "animals": [
+    "octopus"
+  ],
+  "countries": [
+    "United States",
+    "Chile",
+    "Mexico",
+    "Spain",
+    "Colombia"
+  ],
+  "summary": "A push for laws and company rules against octopus farms before any reach commercial scale.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "Two US states have passed bans. National bills have been introduced in five countries, and we have not confirmed that any has passed.",
+  "facts": [
+    {
+      "label": "Laws passed",
+      "value": "California and Washington",
+      "source": {
+        "url": "https://www.ali.fish/octopus-farming-ban",
+        "title": "Aquatic Life Institute: Octopus Farming Ban",
+        "quote": "laws passed, banning octopus farming in U.S. states California",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Bills introduced",
+      "value": "In the US Congress, Chile, Mexico, Spain, and Colombia",
+      "source": {
+        "url": "https://www.ali.fish/octopus-farming-ban",
+        "title": "Aquatic Life Institute: Octopus Farming Ban",
+        "quote": "nationwide bills introduced in the U.S",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Largest planned farm",
+      "value": "Withdrawn in July 2026, after a separate campaign in Spain",
+      "source": {
+        "url": "https://sentientmedia.org/octopuses-won-fight-against-factory-farming/",
+        "title": "Sentient: How Octopuses Won a Fight Against Factory Farming",
+        "quote": "had withdrawn its application to build the octopus farm",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [
+    {
+      "to": "canary-octopus-farm",
+      "relation": "Related campaign",
+      "source": {
+        "url": "https://sentientmedia.org/octopuses-won-fight-against-factory-farming/",
+        "title": "Sentient: How Octopuses Won a Fight Against Factory Farming",
+        "quote": "Plans to build the world’s first commercial octopus farm are dead.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "unknown": [
+    "How much of this was due to one group’s work"
+  ]
+}

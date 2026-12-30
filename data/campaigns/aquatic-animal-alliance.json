@@ -1,0 +1,58 @@
+{
+  "id": "aquatic-animal-alliance",
+  "name": "Aquatic Animal Alliance",
+  "org": "aquatic-life-institute",
+  "animals": [
+    "fish",
+    "shrimp",
+    "octopus"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "A coalition that gets animal groups to make the same requests of certifiers, companies, and governments.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "It has grown to more than 190 groups, and at least one large certifier changed its rules after joint feedback. How much changed on farms because of it is not known.",
+  "facts": [
+    {
+      "label": "Size",
+      "value": "More than 190 organizations in 75 countries",
+      "source": {
+        "url": "https://www.ali.fish/aquatic-animal-alliance",
+        "title": "Aquatic Life Institute: Aquatic Animal Alliance",
+        "quote": "a global coalition that now brings together more than 190 organizations across 75 countries",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Why the funder backed it",
+      "value": "It saw “promising progress”, including five large certifiers adding recommendations to upcoming standards",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/april-2022-animal-welfare-fund-grants",
+        "title": "EA Funds: March-April 2022 Animal Welfare Fund grants",
+        "quote": "influencing five of the most important global aquaculture certifiers to incorporate recommendations to upcoming standards",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [
+    {
+      "to": "globalgap-standard",
+      "relation": "Gave the joint feedback in this campaign",
+      "source": {
+        "url": "https://www.ali.fish/blog/our-first-major-victory",
+        "title": "Aquatic Life Institute: Major Victory",
+        "quote": "ALI organized the first Alliance call between animal nonprofits Animal Equality, Compassion in World Farming, Dyrevernalliansen, Fish Welfare Initiative",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "unknown": [
+    "What it costs to run in a year",
+    "How much change on farms it has led to"
+  ]
+}

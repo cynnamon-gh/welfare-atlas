@@ -1,0 +1,137 @@
+{
+  "id": "india-farm-program",
+  "name": "Alliance for Responsible Aquaculture",
+  "org": "fish-welfare-initiative",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "India"
+  ],
+  "summary": "Staff test water on fish farms and advise farmers on how to fix problems.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "A trial found it likely improves water quality. It helps about 10 fish per dollar, half the group’s own target, but the group has decided to grow it anyway and check its effect again in 2028.",
+  "facts": [
+    {
+      "label": "Trial result",
+      "value": "Poor water was back within limits in three days 82% of the time, against 17% on comparison farms",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/donate",
+        "title": "Fish Welfare Initiative: Donate",
+        "quote": null,
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    },
+    {
+      "label": "Limits of the trial",
+      "value": "It measured water quality, not the fish themselves",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "The evaluation also measured water quality, not fish welfare directly.",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "Fish helped in 2025",
+      "value": "An estimated 1.9 million",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/2025review",
+        "title": "Fish Welfare Initiative: 2025 Year in Review",
+        "quote": null,
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    },
+    {
+      "label": "Disagreement",
+      "value": "The team is “slightly divided” on whether to grow it now",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "We have discussed this thoroughly internally, and team opinion remains slightly divided.",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    },
+    {
+      "label": "What comes next",
+      "value": "Grow from 171 farms to 1,200 by 2029, with a pause in early 2028 to study whether it is worth continuing",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/3yearplan",
+        "title": "Fish Welfare Initiative: Strategic Plan 2027-2029",
+        "quote": "in early 2028, we plan to pause most scaling in order to study the ARA's impact in more depth, and then decide in mid-2028 whether to continue",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-plan-2027-2029.txt"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Lasting effect on fish health"
+  ],
+  "spending": [
+    {
+      "amount_usd": 179830,
+      "period": "2026",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/strategy-2026",
+        "title": "Fish Welfare Initiative: 2026 budget (spreadsheet linked from its site)",
+        "quote": "Programs 179830",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "fwi-budget-2026.xlsx"
+      },
+      "note": "Also covers testing new programs, and leaves out shared office costs."
+    },
+    {
+      "amount_usd": 140000,
+      "period": "2025",
+      "reported_by": "our arithmetic",
+      "source": {
+        "url": "https://www.fishwelfareinitiative.org/post/m-e-january2026",
+        "title": "Fish Welfare Initiative: 2025 Monitoring and Evaluation Report",
+        "quote": "accounting for approximately 20% of FWI’s total annual budget",
+        "checked": "2026-12-30",
+        "seen": "search"
+      },
+      "note": "The group says this program is about 20% of its budget. We applied that to its 2025 spending of about $709,000."
+    },
+    {
+      "amount_usd": 122900,
+      "period": "2024",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1bbNlTFpH6vAHjDwwlU1As5WC7gileDL43FwykPoOKBU/edit?gid=750427486",
+        "title": "Fish Welfare Initiative: 2024 budget (spreadsheet)",
+        "quote": "Alliance for Responsible Aquaculture (ARA)",
+        "checked": "2026-12-30",
+        "seen": "page"
+      },
+      "note": "Rounded, because the sheet converts from rupees at the current rate."
+    },
+    {
+      "amount_usd": 69600,
+      "period": "2023",
+      "planned": true,
+      "reported_by": "the organization itself",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1XCvKNF8Jt2XoZK-dqui2Y2qtmawxnOP6y2NPp8s5uk8/edit?gid=0",
+        "title": "Fish Welfare Initiative: 2023 budget (spreadsheet)",
+        "quote": "Alliance for Responsible Aquaculture and Farmer Change Research (Link B)",
+        "checked": "2026-12-30",
+        "seen": "page"
+      },
+      "note": "Includes research with farmers. Rounded, because the sheet converts from rupees at the current rate."
+    }
+  ]
+}

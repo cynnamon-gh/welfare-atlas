@@ -1,0 +1,16 @@
+{
+  "id": "cg-stir-2023-03",
+  "funder": "coefficient-giving",
+  "recipient": "university-of-stirling",
+  "amount_usd": 146812,
+  "date": "2023-03",
+  "purpose": "Research on stunning farmed fish with electricity",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of £118,780 (approximately $146,812 at the time of conversion) to the University of Stirling to support research led by Dr.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

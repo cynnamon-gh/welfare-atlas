@@ -1,0 +1,41 @@
+{
+  "id": "shannon-davis",
+  "name": "Shannon Davis",
+  "links": [
+    {
+      "to": "shrimp-welfare-project",
+      "relation": "Director of Research & Policy",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/team",
+        "title": "Shrimp Welfare Project: Our Team",
+        "quote": "Shannon Davis Director of Research & Policy",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "to": "aquatic-life-institute",
+      "relation": "Interim board secretary",
+      "source": {
+        "url": "https://www.ali.fish/team/shannon-davis",
+        "title": "Aquatic Life Institute: Shannon Davis",
+        "quote": "Shannon is Aquatic Life Institute’s interim board secretary.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": [
+    {
+      "label": "Before this",
+      "value": "Led The Humane League’s fish welfare program",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/team",
+        "title": "Shrimp Welfare Project: Our Team",
+        "quote": "spearheaded The Humane League’s fish welfare program",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ]
+}

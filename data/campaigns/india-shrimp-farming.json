@@ -1,0 +1,69 @@
+{
+  "id": "india-shrimp-farming",
+  "name": "Sustainable Shrimp Farming in India",
+  "org": "shrimp-welfare-project",
+  "animals": [
+    "shrimp"
+  ],
+  "countries": [
+    "India"
+  ],
+  "summary": "Helps shrimp farmers clean waste from their ponds and keep fewer shrimp in each one.",
+  "outcome": "too early to say",
+  "judged_by": "our reading",
+  "why": "An outside evaluator’s estimate for the 2024 pilot looks good value, but it covers 38 farmers and rests on rough guesses about how much shrimp benefit.",
+  "facts": [
+    {
+      "label": "Farmers who joined in 2024",
+      "value": "38",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1ZMSPjCga107ObiFOG1y7PlHeM_7r60b95wgGuRRUDiE/edit?gid=500921054",
+        "title": "Animal Charity Evaluators: Shrimp Welfare Project cost-effectiveness analysis, 2025 (spreadsheet)",
+        "quote": "Number of farmers recruited in 2024",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Shrimp affected each year",
+      "value": "About 40.5 million, using the charity’s own data",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1ZMSPjCga107ObiFOG1y7PlHeM_7r60b95wgGuRRUDiE/edit?gid=500921054",
+        "title": "Animal Charity Evaluators: Shrimp Welfare Project cost-effectiveness analysis, 2025 (spreadsheet)",
+        "quote": "Total number of shrimps affected annually",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "How it works",
+      "value": "Removes sludge that makes the water toxic, and trains farmers",
+      "source": {
+        "url": "https://www.shrimpwelfareproject.org/farmer-engagement-india",
+        "title": "Shrimp Welfare Project: Farmer Engagement, India",
+        "quote": "SSFI supports the effective management and removal of sludge to promote healthier aquatic ecosystems and shrimp health.",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "spending": [
+    {
+      "amount_usd": 42733,
+      "period": "One year (compared with 2024 results)",
+      "reported_by": "Animal Charity Evaluators",
+      "source": {
+        "url": "https://docs.google.com/spreadsheets/d/1ZMSPjCga107ObiFOG1y7PlHeM_7r60b95wgGuRRUDiE/edit?gid=500921054",
+        "title": "Animal Charity Evaluators: Shrimp Welfare Project cost-effectiveness analysis, 2025 (spreadsheet)",
+        "quote": "expenditures annually (USD)$42,733",
+        "checked": "2026-12-30",
+        "seen": "page"
+      },
+      "note": "About $71,000 once a share of overhead is added."
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Whether farmers will pay for the service themselves"
+  ]
+}

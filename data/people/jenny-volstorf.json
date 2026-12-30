@@ -1,0 +1,18 @@
+{
+  "id": "jenny-volstorf",
+  "name": "Jenny Volstorf",
+  "links": [
+    {
+      "to": "fair-fish",
+      "relation": "Director of the fair-fish database",
+      "source": {
+        "url": "https://fair-fish.net/team/",
+        "title": "fair-fish: Team",
+        "quote": "Jenny Volstorf, Director of the fair‑fish database",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": []
+}

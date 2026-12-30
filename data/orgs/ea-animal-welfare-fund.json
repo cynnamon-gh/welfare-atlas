@@ -1,0 +1,34 @@
+{
+  "id": "ea-animal-welfare-fund",
+  "name": "EA Animal Welfare Fund",
+  "summary": "Makes grants to animal charities from pooled donations, and publishes what they achieved.",
+  "role": "funder",
+  "animals": [
+    "fish",
+    "shrimp",
+    "crab and lobster"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "work": [
+    "funding"
+  ],
+  "facts": [
+    {
+      "label": "What it looks for",
+      "value": "Large, neglected groups of animals, such as farmed fish",
+      "source": {
+        "url": "https://funds.effectivealtruism.org/payouts/april-2022-animal-welfare-fund-grants",
+        "title": "EA Funds: March-April 2022 Animal Welfare Fund grants",
+        "quote": "Large-scale and neglected animal populations (for instance, farmed fish).",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Which grants the anonymous entries in its database refer to"
+  ]
+}

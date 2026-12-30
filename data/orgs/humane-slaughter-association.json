@@ -1,0 +1,36 @@
+{
+  "id": "humane-slaughter-association",
+  "name": "Humane Slaughter Association",
+  "summary": "Funds and shares research on killing animals with less suffering. This page covers only its fish, crab, lobster, octopus, and squid work.",
+  "role": "charity",
+  "animals": [
+    "fish",
+    "crab and lobster",
+    "octopus"
+  ],
+  "countries": [
+    "United Kingdom",
+    "Global"
+  ],
+  "work": [
+    "research",
+    "funding"
+  ],
+  "facts": [
+    {
+      "label": "Wild-caught fish",
+      "value": "Published a report on more humane ways to kill fish at sea",
+      "source": {
+        "url": "https://www.hsa.org.uk/downloads/hsa15403---humane-slaughter-of-wild-caught-fish---report-designweb4-(3).pdf",
+        "title": "Humane Slaughter Association: Humane slaughter of wild-caught fish",
+        "quote": "Humane slaughter of wild-caught fish",
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Whether any fishing fleet has acted on its wild-caught fish report"
+  ]
+}

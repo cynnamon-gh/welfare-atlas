@@ -1,0 +1,16 @@
+{
+  "id": "cg-hsa-2019-03",
+  "funder": "coefficient-giving",
+  "recipient": "humane-slaughter-association",
+  "amount_usd": 570402,
+  "date": "2019-03",
+  "purpose": "Research on how wild-caught fish are killed",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "recommended a grant of £430,915 ($570,402.19 at the time of conversion) over two years to the Humane Slaughter Association (HSA) to support research on ways to improve the welfare of wild-caught fish.",
+    "checked": "2026-12-30",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

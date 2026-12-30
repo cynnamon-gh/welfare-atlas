@@ -1,0 +1,18 @@
+{
+  "id": "william-bench",
+  "name": "William Bench",
+  "links": [
+    {
+      "to": "aquatic-life-institute",
+      "relation": "Founder",
+      "source": {
+        "url": "https://www.ali.fish/blog/our-first-major-victory",
+        "title": "Aquatic Life Institute: Major Victory",
+        "quote": "William Bench, ALI Founder & President",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": []
+}

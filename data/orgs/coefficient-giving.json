@@ -1,0 +1,48 @@
+{
+  "id": "coefficient-giving",
+  "name": "Coefficient Giving",
+  "summary": "A large foundation, formerly Open Philanthropy, with a farm animal welfare program.",
+  "role": "funder",
+  "animals": [
+    "fish",
+    "shrimp"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "work": [
+    "funding"
+  ],
+  "facts": [
+    {
+      "label": "Size of its fish and shrimp giving",
+      "value": "About $38 million in 60 grants, from late 2016 to mid-2025. This atlas has about $25 million of that",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "University of Stirling — Fish Welfare Research (2025)",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      },
+      "note": "Our own count of its farm animal grants with fish, shrimp, or similar words in the title. Some also pay for other work. The quote is one example."
+    },
+    {
+      "label": "Largest pieces still missing",
+      "value": "Two grants to Compassion in World Farming that mix fish and cages, then FAI Farms, the Norwegian group Dyrevernalliansen, Wageningen University, and the Aquaculture Stewardship Council",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "Dyrevernalliansen — Fish Welfare Advocacy",
+        "checked": "2026-12-30",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      },
+      "note": "The quote is one example."
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Grants since mid-2025"
+  ]
+}

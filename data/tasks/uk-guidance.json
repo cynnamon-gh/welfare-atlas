@@ -1,0 +1,9 @@
+{
+  "id": "uk-guidance",
+  "name": "Has the UK published its guidance on killing crabs and lobsters?",
+  "kind": "Update a campaign",
+  "detail": "We found no sign of it by December 2026. Check GOV.UK.",
+  "start_url": "https://www.gov.uk/",
+  "status": "open",
+  "order": 7
+}

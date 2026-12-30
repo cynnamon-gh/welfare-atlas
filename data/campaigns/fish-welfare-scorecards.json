@@ -1,0 +1,54 @@
+{
+  "id": "fish-welfare-scorecards",
+  "name": "Scoring fish producers on animal welfare",
+  "org": "compassion-in-world-farming",
+  "animals": [
+    "fish"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Public scorecards that compare what big fish producers promise on welfare.",
+  "outcome": "too early to say",
+  "judged_by": "our reading",
+  "why": "Producers were shown their scores first and could update their public policies. We found no evidence yet of changes on farms, and the scorecard measures only what companies publish.",
+  "facts": [
+    {
+      "label": "Salmon, 2023",
+      "value": "Eight producers, with more than half of the world’s farmed salmon",
+      "source": {
+        "url": "https://thefishsite.com/articles/compassion-in-world-farming-develops-salmon-welfare-scorecard-for-aquaculture",
+        "title": "The Fish Site: Compassion in World Farming develops salmon welfare scorecard",
+        "quote": "evaluated the public policies of eight salmon producers in their transparent reporting of key welfare issues, which together represent more than 50 percent of worldwide salmon production",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "How it scores",
+      "value": "From public company information only",
+      "source": {
+        "url": "https://thefishsite.com/articles/compassion-in-world-farming-develops-salmon-welfare-scorecard-for-aquaculture",
+        "title": "The Fish Site: Compassion in World Farming develops salmon welfare scorecard",
+        "quote": "based on assessments made from publicly available company information, rated across 13 welfare parameters",
+        "checked": "2026-12-30",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Sea bass and sea bream, 2026",
+      "value": "13 producers, with about 36% of the world’s supply",
+      "source": {
+        "url": "https://www.thegrocer.co.uk/news/compassion-in-world-farming-launches-sea-bass-and-sea-bream-welfare-scorecard/715171.article",
+        "title": "The Grocer: Sea Bass and Sea Bream Welfare Scorecard",
+        "quote": null,
+        "checked": "2026-12-30",
+        "seen": "search"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Whether any producer changed its farms because of a score"
+  ]
+}

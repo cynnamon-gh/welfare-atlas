@@ -1,0 +1,9 @@
+{
+  "id": "stunner-audit",
+  "name": "Look for anyone checking stunner use independently",
+  "kind": "Test a gap",
+  "detail": "If someone already does this, the gap should come down.",
+  "start_url": "https://www.shrimpwelfareproject.org/shrimpact",
+  "status": "open",
+  "order": 8
+}

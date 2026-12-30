@@ -1,0 +1,15 @@
+{
+  "id": "awf-ali-2025-q2",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "aquatic-life-institute",
+  "amount_usd": 130000,
+  "date": "2025 Q2",
+  "purpose": "Policy, certification, and company reforms",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: grants database (CSV download)",
+    "quote": "\"Scaling cost-effective reforms in policy, certification, and corporations to address systemic aquatic animal suffering\",Aquatic Life Institute,130000,2025 Q2",
+    "checked": "2026-12-30",
+    "seen": "page"
+  }
+}

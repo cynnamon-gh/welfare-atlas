@@ -1,0 +1,9 @@
+{
+  "id": "add-fai-farms",
+  "name": "Add FAI Farms’ tilapia project",
+  "kind": "New organization and its grants",
+  "detail": "Coefficient Giving’s archive lists about $1.9 million for tilapia and similar work. Add the organization, each grant, and what came of it.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "open",
+  "order": -4
+}
