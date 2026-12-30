@@ -1,4 +1,4 @@
-# Add to the atlas
+# Add to the Welfare Atlas
 
 This page is for people, and for Claude or any other AI helping them. One finished record with real sources is worth more than ten guesses.
 

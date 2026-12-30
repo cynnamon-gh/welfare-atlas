@@ -1,6 +1,8 @@
-# Fish and shrimp atlas (prototype)
+# Welfare Atlas (prototype)
 
-Who works on fish and shrimp welfare, who funds them, what they tried, and what is missing. Every fact has a source. It began with fish and shrimp and is growing to cover other farmed animals and wild animals.
+https://welfareatlas.netlify.app
+
+Who works on animal welfare, who funds them, what they tried, and what is missing. Every fact has a source. It began with fish and shrimp and is growing to cover other farmed animals and wild animals.
 
 **This is a draft.** Claude wrote these records from public sources. No person has checked them all, and none of the groups named here have reviewed them. Corrections are welcome.
 

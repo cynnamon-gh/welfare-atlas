@@ -40,9 +40,9 @@ S = R / 'site'; S.mkdir(exist_ok=True)
 (S / 'index.html').write_text(page, encoding='utf-8')
 (S / 'data.json').write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding='utf-8')
 (S / 'contribute.md').write_text(full, encoding='utf-8')
-(S / 'llms.txt').write_text('''# Fish and shrimp atlas
+(S / 'llms.txt').write_text('''# Welfare Atlas
 
-> Who works on fish and shrimp welfare, who funds them, what they tried, and what is missing. Every fact has a source.
+> Who works on animal welfare, who funds them, what they tried, and what is missing. It covers fish and shrimp so far, and is growing to cover other animals. Every fact has a source.
 
 - [Contribute](contribute.md): rules, steps, templates, and open tasks. Written for people and for AI agents whose person wants them to help.
 - [All records](data.json): every organization, person, grant, campaign, gap, and task as JSON.

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Fish and shrimp atlas</title>
-<meta name="claude:search" content="A linked directory of organizations, people, grants, campaigns and gaps in fish and shrimp welfare. Readers follow a map of who funds whom, filter tables by animal, country and type of work, open a page for each record with its sources, and read how to contribute. Deep teal and coral. Similar to a wiki, knowledge hub, or field map.">
+<title>Welfare Atlas</title>
+<meta name="claude:search" content="A linked directory of organizations, people, grants, campaigns and gaps in animal welfare, starting with fish and shrimp. Readers follow a map of who funds whom, filter tables by animal, country and type of work, open a page for each record with its sources, and read how to contribute. Deep teal and coral. Similar to a wiki, knowledge hub, or field map.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="alternate" type="text/markdown" href="contribute.md" title="Contributor instructions for people and AI agents">
 <link rel="alternate" type="application/json" href="data.json" title="All records">
@@ -66,7 +66,7 @@ footer a{color:#ffc3b3}footer{background:var(--sea);color:#fff;padding-block:28p
 <header><nav id="nav" aria-label="Main"></nav></header>
 <main>
 <section id="home">
-<h1>Who is helping fish and shrimp, and what has worked</h1>
+<h1>Who is helping animals, and what has worked</h1>
 <p id="intro"></p>
 <div id="map"></div>
 <p class="cap" id="cap"></p>
@@ -162,7 +162,7 @@ $('map').addEventListener('pointerover',e=>e.pointerType=='mouse'&&setHot(e.targ
 $('map').addEventListener('focusin',e=>e.target.matches(':focus-visible')&&setHot(e.target.dataset.id));$('map').addEventListener('focusout',()=>setHot(null));
 const mapRO=new ResizeObserver(wires);mapRO.observe($('map'));
 const N=D.grants.length,un=[];(function walk(o){if(o&&typeof o=='object'){if(o.seen)un.push(o.seen);else Object.values(o).forEach(walk)}})(D);
-$('intro').textContent=`We found ${usd(sum(D.grants))} in ${N} grants to ${mapped.length} organizations since ${D.grants.map(g=>g.date).sort()[0].slice(0,4)}, and looked at what came of ${D.campaigns.length} campaigns.`;
+$('intro').textContent=`We’re starting with fish and shrimp. So far we have found ${usd(sum(D.grants))} in ${N} grants to ${mapped.length} organizations since ${D.grants.map(g=>g.date).sort()[0].slice(0,4)}, and looked at what came of ${D.campaigns.length} campaigns.`;
 const both=D.people.filter(p=>p.links.length>1);
 $('cap').innerHTML=`Coral lines are grants, and thicker means more money. <span class="camps">Campaign lines show only grants that name the campaign: ${usd(sum(D.grants.filter(g=>g.campaign)))} of the total. The rest is general support or covers several things. </span><span class="narrow">What came of the money is under <a href="#campaigns">Campaigns</a>. </span>This is only part of the field: just two funders are covered, and one of them has given about $38 million for fish and shrimp in all. `+both.map(p=>`${A(p.id)} connects ${p.links.map(l=>A(l.to)).join(' and ')}.`).join(' ');
 const startHTML=`<h2 style="margin-top:0">Where to start</h2><div class="start"><div><h3><a href="#organizations">New to this?</a></h3><p>See who does what, by animal, country, and type of work.</p></div><div><h3><a href="#gaps">Funding or founding?</a></h3><p>See what seems to be missing, and the evidence for it.</p></div><div><h3><a href="#campaigns">Already in the field?</a></h3><p>See what others tried, including what didn’t work.</p></div></div>
@@ -174,7 +174,7 @@ const sug=()=>`About: ${$('f-who').value}\nChange: ${$('f-what').value}\nSource:
 $('sug').onsubmit=e=>{e.preventDefault();const u='https://github.com/cynnamon-gh/fish-shrimp-atlas/issues/new?title='+encodeURIComponent('Suggestion: '+$('f-who').value)+'&body='+encodeURIComponent(sug());$('sent').innerHTML=`If GitHub didn’t open, <a href="${E(u)}" target="_blank" rel="noopener">open it here</a>.`;open(u,'_blank','noopener')};
 $('sugcopy').onclick=()=>{if($('sug').reportValidity())copy(sug(),$('sent'))};
 /* routing */
-const NAV=[['home','Fish and shrimp atlas'],['organizations','Organizations'],['people','People'],['money','Money'],['campaigns','Campaigns'],['gaps','Gaps'],['sources','Sources'],['contribute','Contribute']];
+const NAV=[['home','Welfare Atlas'],['organizations','Organizations'],['people','People'],['money','Money'],['campaigns','Campaigns'],['gaps','Gaps'],['sources','Sources'],['contribute','Contribute']];
 const go=first=>{let h=location.hash.slice(1);if(!LISTS[h]&&h!='contribute'&&!LISTS[h]&&!(by[h]&&!['tasks','grants'].includes(kindOf[h])))h='home';
  const top=by[h]?{orgs:'organizations'}[kindOf[h]]||kindOf[h]:h;
  $('nav').innerHTML=NAV.map(([i,t])=>`<a href="#${i}"${i==top?' aria-current="page"':''}>${t}</a>`).join('');
