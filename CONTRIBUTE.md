@@ -47,6 +47,7 @@ If you can't run commands or see the project folder, use `data.json` in place of
 - **What's the difference between a grant and spending?** A grant is money a charity was given. `spending` is what a campaign cost to run, from the charity's accounts or an evaluator. Don't add the two together. If it is a budget rather than money already spent, add `"planned": true`. Put the most useful figure first.
 - **My fact needs two sources.** Split it into two facts, each with its own source.
 - **My source is a spreadsheet.** Quote the row exactly as it appears in the file.
+- **Can I keep a copy of the page?** Not in this project, because the page belongs to someone else. If your person agrees, save it at `https://web.archive.org/save` and add the dated link to the source as `"archived"`. This is optional, and most useful for pages that change often.
 - **The same grant seems to be listed twice.** Record it once and explain in a `note`.
 
 ## Finish what you can, and flag it for a person, when

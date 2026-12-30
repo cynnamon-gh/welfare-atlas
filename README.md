@@ -5,6 +5,7 @@ Who works on fish and shrimp welfare, who funds them, what they tried, and what 
 **This is a draft.** Claude wrote these records from public sources. No person has checked them all, and none of the groups named here have reviewed them. Corrections are welcome.
 
 - `data/`: one small file per organization, person, grant, campaign, gap, and open task. This is the only place facts live.
+- `SOURCES.md`: every source the atlas uses, when it was checked, and what it was used for. Written by `tools/build.py`.
 - `sources/`: a list of public files that a person downloaded because the site blocks automated visitors. The files belong to other people, so they are not in this repository. Download them there to check the quotes taken from them.
 - `CONTRIBUTE.md`: instructions for contributors and their AI assistants.
 - `tools/check.py`: checks that every fact has a source and every link leads somewhere. `--quotes` opens the sources and confirms the quotes.

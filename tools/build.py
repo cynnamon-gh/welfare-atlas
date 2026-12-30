@@ -46,4 +46,25 @@ S = R / 'site'; S.mkdir(exist_ok=True)
 
 Facts marked "seen": "search" are not confirmed. Say so if you repeat them.
 ''', encoding='utf-8')
+# SOURCES.md: the same list as the site's Sources page, for people reading on GitHub.
+found = {}
+def walk(o, name):
+    if isinstance(o, dict):
+        if o.get('seen'):
+            x = found.setdefault(o['url'], {'title': o['title'], 'checked': '', 'seen': 'search', 'archived': '', 'used': []})
+            x['checked'] = max(x['checked'], o['checked']); x['archived'] = o.get('archived') or x['archived']
+            if o['seen'] != 'search': x['seen'] = o['seen']
+            if name not in x['used']: x['used'].append(name)
+        else:
+            for v in o.values(): walk(v, name)
+    elif isinstance(o, list):
+        for v in o: walk(v, name)
+names = {r['id']: r['name'] for r in data['orgs']}
+for k in data:
+    if k != 'tasks':
+        for r in data[k]: walk(r, names[r['recipient']] if k == 'grants' else r['name'])
+SEEN = {'page': 'Opened the page', 'file': 'Read a downloaded copy', 'search': '**Not yet confirmed**'}
+cell = lambda t: t.replace('|', '\\|')
+lines = [f"| [{cell(x['title'])}](<{u}>) | {x['checked']} | [{'Saved copy' if x['archived'] else 'Look for one'}](<{x['archived'] or 'https://web.archive.org/web/' + x['checked'].replace('-', '') + '/' + u}>) | {SEEN[x['seen']]} | {cell(', '.join(x['used']))} |" for u, x in sorted(found.items(), key=lambda i: i[1]['title'].lower())]
+(R / 'SOURCES.md').write_text('# Sources\n\nEvery page and file the atlas relies on, and when it was last looked at. `tools/build.py` writes this list from `data/`, so don\'t edit it by hand.\n\nPages change, so each fact in `data/` keeps the exact words it relies on. Full copies are not stored here, because the pages belong to other people. "Look for one" opens the Wayback Machine, which may not have a copy.\n\n| Source | Last checked | Saved copy | How we saw it | Used for |\n|---|---|---|---|---|\n' + '\n'.join(lines) + '\n', encoding='utf-8')
 print(f'Built site/index.html ({len(page) // 1024} KB)')

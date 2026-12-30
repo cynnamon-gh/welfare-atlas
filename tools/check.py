@@ -38,6 +38,7 @@ def source(where, s):
     try:
         if datetime.date.fromisoformat(s.get('checked', '')) > datetime.date.today() + datetime.timedelta(1): errors.append(f'{where}: checked date is in the future')
     except (ValueError, TypeError): errors.append(f'{where}: checked date must look like 2026-12-30')
+    if s.get('archived') and not re.match(r'https://web\.archive\.org/web/\d+/', s['archived']): errors.append(f'{where}: "archived" must be a dated link such as https://web.archive.org/web/20261230120000/https://example.org/')
     if s.get('seen') == 'search': unconfirmed.append(where)
     if s.get('seen') == 'page' and s.get('quote'): quotes.append((where, s['url'], s['quote']))
     if s.get('seen') == 'file':
