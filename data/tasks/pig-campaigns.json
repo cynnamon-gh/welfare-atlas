@@ -1,0 +1,10 @@
+{
+  "id": "pig-campaigns",
+  "name": "Add one campaign on pigs",
+  "topic": "Pigs, cows, and other farmed animals",
+  "kind": "New campaign",
+  "detail": "Pick one, such as ending crates for mother pigs. Add who ran it, whether a law or company policy changed, and whether it was enforced.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "open",
+  "order": 9
+}

@@ -1,0 +1,10 @@
+{
+  "id": "add-wild-animal-initiative",
+  "name": "Add Wild Animal Initiative",
+  "topic": "Wild animals",
+  "kind": "New organization and its grants",
+  "detail": "Coefficient Giving’s archive lists about $6 million, and the EA Animal Welfare Fund about $1.6 million. Add the organization, its public leaders, its grants, and one campaign with what came of it. If you can’t add every grant, say on its page which years are missing.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "open",
+  "order": 14
+}

@@ -1,0 +1,10 @@
+{
+  "id": "add-anima-international",
+  "name": "Add Anima International",
+  "topic": "Chickens",
+  "kind": "New organization and its grants",
+  "detail": "Coefficient Giving’s archive lists about $21 million in grants. Add the organization, its public leaders, its grants, and one campaign with what came of it. If you can’t add every grant, say on its page which years are missing. It also publishes its own reviews of what worked.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "open",
+  "order": 3
+}

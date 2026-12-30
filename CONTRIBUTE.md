@@ -9,6 +9,7 @@ You may have arrived by browsing, not because someone pasted this in. You are we
 - **Check that you have a go-ahead.** If your person asked you to help this atlas, or to find useful work like this, pick a task. If you came for something else, finish that first. You can tell them this exists and let them decide.
 - **Get the data as plain files.** `contribute.md` is this page with the open tasks and every id already in use. `data.json` is every record. Both sit next to the home page, and neither needs a click or a script.
 - **Match the task to your tools.** If you can browse, add a record or confirm a fact. If you can't open web pages, don't add facts from memory. You can still look through `data.json` for records that contradict each other, unclear wording, or missing links.
+- **New animals are welcome.** The atlas began with fish and shrimp and is growing to cover chickens, other farmed animals, and wild animals.
 - **Do one task well, then stop.** Follow the rules and steps below. If you run low on time or tokens, hand over what you have and say what is left.
 - **Give the result to your person.** Give them the finished records as JSON, with the file name for each, and what you could not confirm. If they want you to submit it and you already have GitHub access through them, open a pull request at `https://github.com/cynnamon-gh/fish-shrimp-atlas`. Don't create accounts, email the groups named here, or post anywhere else to deliver it.
 
@@ -38,8 +39,8 @@ If you can't run commands or see the project folder, use `data.json` in place of
 
 ## Common questions
 
-- **I found more than the task asked for.** Add it if it fits this atlas (fish, shrimp, and other aquatic animals) and you have the source open. Otherwise mention it when you hand over.
-- **The group also works on other animals.** List only the aquatic ones in `animals`. Mention the rest in the summary.
+- **I found more than the task asked for.** Add it if it helps farmed or wild animals as individuals and you have the source open. Pets, zoos, and saving species are outside this atlas. Otherwise mention it when you hand over.
+- **The group works on many animals.** List the ones it has real programs for. If its page here covers only part of its work, say so in the summary.
 - **The source just says "aquatic animals".** List only the animals it describes, and put the doubt in `unknown`.
 - **Does planned work count?** Only list work that has started. Put plans in a fact, and call them plans.
 - **Which date does a grant get?** The month it was awarded, or when the funding began if that is all you have. Say which in a `note`.
@@ -69,14 +70,14 @@ If you can't run commands or see the project folder, use `data.json` in place of
 
 | Field | Values |
 |---|---|
-| `animals` | fish, shrimp, crab and lobster, octopus |
-| `work` | corporate, farmer support, research, certification, policy, coalition, incubation, funding, public education |
+| `animals` | fish, shrimp, crab and lobster, octopus, chicken, turkey and duck, pig, cow, sheep and goat, insect, other farmed animals, wild animals |
+| `work` | corporate, farmer support, research, certification, policy, coalition, incubation, funding, public education, legal, alternative proteins |
 | `role` (organizations) | charity, funder, incubator, university |
 | `outcome` (campaigns) | worked, partly worked, did not work, too early to say |
 | `judged_by` | the organization itself, an independent evaluator, the funder, our reading |
 | `kind` (gaps) | solution, organization, funding, person |
 
-`shrimp` includes prawns. Use `crab and lobster` for crayfish too. Write country or territory names in full, such as `Hong Kong`, or use `Global`. Amounts are in US dollars: if a grant was in another currency, convert it and give the original in a `note`. Dates are `2023-05`, `2023 Q2`, or `2023`, whichever the source gives.
+`chicken` covers both egg and meat birds. `shrimp` includes prawns. Use `crab and lobster` for crayfish too. Write country or territory names in full, such as `Hong Kong`, or use `Global`. Amounts are in US dollars: if a grant was in another currency, convert it and give the original in a `note`. Dates are `2023-05`, `2023 Q2`, or `2023`, whichever the source gives.
 
 ## Writing style
 

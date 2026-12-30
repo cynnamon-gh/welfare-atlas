@@ -5,5 +5,6 @@
   "detail": "The database lists $72,000 twice in early 2026, for slightly different work. Work out whether they are separate grants.",
   "start_url": "https://funds.effectivealtruism.org/api/grants",
   "status": "open",
-  "order": 4
+  "order": 4,
+  "topic": "Fish, shrimp, and other aquatic animals"
 }

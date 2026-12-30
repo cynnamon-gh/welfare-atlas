@@ -1,0 +1,10 @@
+{
+  "id": "awf-all-grants",
+  "name": "Add more EA Animal Welfare Fund grants",
+  "topic": "Funders and money",
+  "kind": "New grants",
+  "detail": "The fund’s own list has 395 grants, worth about $29 million. Pick one year, and add the grants to groups that are already in the atlas first.",
+  "start_url": "https://funds.effectivealtruism.org/api/grants",
+  "status": "open",
+  "order": 19
+}

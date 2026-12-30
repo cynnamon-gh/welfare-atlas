@@ -1,0 +1,10 @@
+{
+  "id": "wild-animal-grantees",
+  "name": "Add the research Wild Animal Initiative pays for",
+  "topic": "Wild animals",
+  "kind": "New grants",
+  "detail": "It gives grants as well as receiving them, so it needs to be listed as a funder too. Start with five grants and what each one found.",
+  "start_url": "https://www.wildanimalinitiative.org/grantees",
+  "status": "open",
+  "order": 15
+}

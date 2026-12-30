@@ -1,0 +1,10 @@
+{
+  "id": "shared-boards",
+  "name": "Find people who connect two groups",
+  "topic": "People and connections",
+  "kind": "New connections",
+  "detail": "Look for people who sit on one group’s board and work at another, or who moved between groups. The atlas has only one such person so far.",
+  "start_url": "https://www.shrimpwelfareproject.org/team",
+  "status": "open",
+  "order": 22
+}

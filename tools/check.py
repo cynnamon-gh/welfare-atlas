@@ -10,15 +10,16 @@ ROOT = Path(__file__).resolve().parent.parent / 'data'
 KINDS = ['orgs', 'people', 'grants', 'campaigns', 'gaps', 'tasks']
 OUTCOMES = {'worked', 'partly worked', 'did not work', 'too early to say'}
 JUDGES = {'the organization itself', 'an independent evaluator', 'the funder', 'our reading'}
-ANIMALS = {'fish', 'shrimp', 'crab and lobster', 'octopus'}
-WORK = {'corporate', 'farmer support', 'research', 'certification', 'policy', 'coalition', 'incubation', 'funding', 'public education'}
+ANIMALS = {'fish', 'shrimp', 'crab and lobster', 'octopus', 'chicken', 'turkey and duck', 'pig', 'cow', 'sheep and goat', 'insect', 'other farmed animals', 'wild animals'}
+TOPICS = ['Chickens', 'Pigs, cows, and other farmed animals', 'Wild animals', 'Funders and money', 'People and connections', 'Whole-field questions', 'Fish, shrimp, and other aquatic animals']
+WORK = {'corporate', 'farmer support', 'research', 'certification', 'policy', 'coalition', 'incubation', 'funding', 'public education', 'legal', 'alternative proteins'}
 ROLES = {'charity', 'funder', 'incubator', 'university'}
 GAPS = {'solution', 'organization', 'funding', 'person'}
 NEED = {
  'orgs': 'name summary role animals countries work facts links unknown', 'people': 'name links facts',
  'grants': 'funder recipient amount_usd date purpose source',
  'campaigns': 'name org animals countries summary outcome judged_by why facts links unknown',
- 'gaps': 'name kind animals countries summary reasoning would_fill facts links', 'tasks': 'name kind detail start_url status order'}
+ 'gaps': 'name kind animals countries summary reasoning would_fill facts links', 'tasks': 'name topic kind detail start_url status order'}
 errors, recs, quotes, unconfirmed, missing = [], {}, [], [], {}
 for kind in KINDS:
     for p in sorted((ROOT / kind).glob('*.json')):
@@ -78,6 +79,7 @@ for i, (kind, r) in recs.items():
         if r.get('role') not in ROLES: errors.append(f'{i}: unknown role')
         for w in r.get('work', []):
             if w not in WORK: errors.append(f'{i}: unknown work type "{w}" (use {", ".join(sorted(WORK))})')
+    if kind == 'tasks' and r.get('topic') not in TOPICS: errors.append(f'{i}: topic must be one of {TOPICS}')
     if kind == 'people' and not r.get('links'): errors.append(f'{i}: a person needs a public role at an organization')
     if kind == 'campaigns':
         for s in r.get('spending', []):

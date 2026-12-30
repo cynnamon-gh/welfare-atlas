@@ -1,0 +1,10 @@
+{
+  "id": "wild-animal-map",
+  "name": "Who else works on wild animal welfare?",
+  "topic": "Wild animals",
+  "kind": "New organizations",
+  "detail": "Find up to five other groups that help wild animals as individuals, as opposed to protecting species. One short record each is enough.",
+  "start_url": "https://funds.effectivealtruism.org/api/grants",
+  "status": "open",
+  "order": 16
+}

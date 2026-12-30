@@ -1,0 +1,10 @@
+{
+  "id": "insect-farming",
+  "name": "Add the work on farmed insects",
+  "topic": "Pigs, cows, and other farmed animals",
+  "kind": "New organizations and campaign",
+  "detail": "The EA Animal Welfare Fund has paid Eurogroup for Animals and others to work on insect farming. Add the groups, the grants, and any policy change.",
+  "start_url": "https://funds.effectivealtruism.org/api/grants",
+  "status": "open",
+  "order": 12
+}

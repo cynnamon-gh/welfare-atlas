@@ -1,0 +1,10 @@
+{
+  "id": "leaders-of-big-groups",
+  "name": "Add the leaders of one large group",
+  "topic": "People and connections",
+  "kind": "New people",
+  "detail": "Public leadership roles only, from the group’s own team page. Skip anyone who works on investigations.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "open",
+  "order": 21
+}

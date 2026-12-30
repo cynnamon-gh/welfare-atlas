@@ -1,0 +1,10 @@
+{
+  "id": "dairy-cow-gap",
+  "name": "Is anyone working on dairy cows?",
+  "topic": "Pigs, cows, and other farmed animals",
+  "kind": "Test a possible gap",
+  "detail": "Searching the titles in Coefficient Giving’s archive, we found one dairy grant: $110,050 to Sneha’s Care in 2021. Look for other groups and funders before calling it a gap.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "open",
+  "order": 10
+}

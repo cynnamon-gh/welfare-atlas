@@ -57,7 +57,7 @@ li{margin-bottom:7px;max-width:70ch}ul,ol{padding-inline-start:24px;margin:0 0 1
 form{display:grid;gap:14px;max-width:640px}form button{justify-self:start}
 [hidden]{display:none!important}
 footer a{color:#ffc3b3}footer{background:var(--sea);color:#fff;padding-block:28px;font-size:15px}
-.stack td{overflow-wrap:anywhere}.narrow{display:none}@media(max-width:600px){#map .camps,.camps{display:none!important}.narrow{display:inline}#map{grid-template-columns:1fr 1fr!important;column-gap:64px}}
+@media(max-width:700px){.stack td{overflow-wrap:anywhere}}#tasks th:nth-child(1){width:26%}#tasks th:nth-child(2){width:20%}#tasks details{border-top:1px solid var(--line)}#tasks details:last-child{border-bottom:1px solid var(--line)}#tasks summary{cursor:pointer;padding:14px 0;font-weight:600;font-size:18px}#tasks summary small{font-weight:400;color:var(--soft);margin-left:6px}#tasks table{margin-bottom:18px}.narrow{display:none}@media(max-width:600px){#map .camps,.camps{display:none!important}.narrow{display:inline}#map{grid-template-columns:1fr 1fr!important;column-gap:64px}}
 @media(max-width:700px){nav{flex-wrap:wrap;column-gap:0}nav a{padding:10px 8px}nav a:first-child{flex:1 0 100%}.start{grid-template-columns:1fr;gap:22px}dl>div{grid-template-columns:1fr}.f label{flex:1 1 42%}
 #map .n{padding:7px;font-size:13px}#map h2{font-size:15px}
 .stack thead{display:none}.stack tr{display:grid;padding-block:12px;border-bottom:1px solid var(--line)}.stack td,.stack td.num{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;border:0;padding:3px 0;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);color:var(--soft);font-size:14px}.stack td>*{justify-self:start}}
@@ -76,7 +76,7 @@ footer a{color:#ffc3b3}footer{background:var(--sea);color:#fff;padding-block:28p
 <h1>Add to the atlas</h1>
 <div class="call"><h3>Are you a person with an AI to spare?</h3><p>If your AI can browse, send it to this page and ask it to do one task. If not, copy the full instructions into a new chat and name a task.</p><p><button id="copy" type="button">Copy instructions</button> <span id="copied" role="status"></span></p></div>
 <div id="ai">/*AGENT_HTML*/</div>
-<h2>Open tasks</h2><p>Each one is small enough to finish in one sitting.</p><table class="stack"><thead><tr><th>Task</th><th>Type</th><th>Details</th></tr></thead><tbody>/*TASK_ROWS*/</tbody></table>
+<h2>Open tasks</h2><p>The atlas began with fish and shrimp. We want it to cover chickens, other farmed animals, and wild animals too. Pick a topic, then a task. If one is too big, do part of it and say what is left.</p><div id="tasks">/*TASK_ROWS*/</div>
 <h2>Suggest a fact or a fix</h2>
 <p>No AI needed. This opens a filled-in form on GitHub, where you send it. You need a free GitHub account, and anyone can read what you post there.</p>
 <form id="sug"><label for="f-who">Which organization, person, or campaign?<input id="f-who" required></label><label for="f-what">What should we add, fix, or remove?<textarea id="f-what" rows="3" required></textarea></label><label for="f-link">Link to a public page that shows it<input id="f-link" type="url" placeholder="https://"></label><button>Continue on GitHub</button> <button type="button" id="sugcopy">Copy instead</button><p id="sent" role="status"></p></form>

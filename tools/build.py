@@ -25,10 +25,13 @@ def md(text):
     return '\n'.join(out)
 guide = (R / 'CONTRIBUTE.md').read_text(encoding='utf-8')
 tasks = sorted((t for t in data['tasks'] if t['status'] == 'open'), key=lambda t: t['order'])
-full = guide.strip() + '\n\n## Open tasks\n\n' + '\n'.join(f"- **{t['name']}** (`{t['id']}`). {t['kind']}. {t['detail']} Start: {t['start_url']}" for t in tasks)
+TOPICS = eval(re.search(r'^TOPICS = (.*)$', (R / 'tools/check.py').read_text(encoding='utf-8'), re.M)[1])
+topics = [(k, [t for t in tasks if t['topic'] == k]) for k in TOPICS if any(t['topic'] == k for t in tasks)]
+full = guide.strip() + '\n\n## Open tasks\n\n' + '\n\n'.join(f'### {k}\n\n' + '\n'.join(f"- **{t['name']}** (`{t['id']}`). {t['kind']}. {t['detail']} Start: {t['start_url']}" for t in ts) for k, ts in topics)
 full += '\n\n## Ids already in the atlas\n\n' + '\n'.join(f"- {k}: " + ', '.join(r['id'] for r in data[k]) for k in ('orgs', 'people', 'campaigns', 'gaps', 'grants')) + '\n'
 esc = lambda s: html.escape(str(s))
-task_rows = ''.join(f'<tr><td data-l="Task"><strong>{esc(t["name"])}</strong></td><td data-l="Type">{esc(t["kind"])}</td><td data-l="Details"><span>{esc(t["detail"])} <a href="{esc(t["start_url"])}">Start here</a></span></td></tr>' for t in tasks)
+row = lambda t: f'<tr><td data-l="Task"><strong>{esc(t["name"])}</strong></td><td data-l="Type">{esc(t["kind"])}</td><td data-l="Details"><span>{esc(t["detail"])} <a href="{esc(t["start_url"])}">Start here</a></span></td></tr>'
+task_rows = ''.join(f'<details{" open" if i == 0 else ""}><summary>{esc(k)} <small>{len(ts)} task{"" if len(ts) == 1 else "s"}</small></summary><table class="stack"><thead><tr><th>Task</th><th>Type</th><th>Details</th></tr></thead><tbody>{"".join(map(row, ts))}</tbody></table></details>' for i, (k, ts) in enumerate(topics))
 page = (R / 'tools/page.html').read_text(encoding='utf-8')
 safe = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 agents, people = re.match(r'(?s)(.*?)(## The five rules.*)', guide[guide.index('## If you are an AI'):]).groups()

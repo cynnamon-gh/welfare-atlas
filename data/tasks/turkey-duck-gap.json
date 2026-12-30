@@ -1,0 +1,10 @@
+{
+  "id": "turkey-duck-gap",
+  "name": "Is anyone working on turkeys and ducks?",
+  "topic": "Pigs, cows, and other farmed animals",
+  "kind": "Test a possible gap",
+  "detail": "We found no grants in Coefficient Giving’s archive with turkeys or ducks in the title. (One mentions Turkey, the country.) Look for groups and other funders before calling it a gap.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "open",
+  "order": 11
+}

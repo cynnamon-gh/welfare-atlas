@@ -1,0 +1,10 @@
+{
+  "id": "add-ace-movement-grants",
+  "name": "Add Animal Charity Evaluators’ Movement Grants",
+  "topic": "Funders and money",
+  "kind": "New funder and its grants",
+  "detail": "It makes many small grants around the world. Start with the latest round. Note that it also reviews charities it funds.",
+  "start_url": "https://animalcharityevaluators.org/blog/category/movement-grants",
+  "status": "open",
+  "order": 17
+}

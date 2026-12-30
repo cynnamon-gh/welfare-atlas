@@ -1,0 +1,10 @@
+{
+  "id": "add-more-funders",
+  "name": "Find funders we have missed",
+  "topic": "Funders and money",
+  "kind": "New funders",
+  "detail": "Everything here comes from two funders. Look for others that publish their animal grants, such as foundations, governments, and national charities. One funder with three sourced grants is a good result.",
+  "start_url": "https://animalcharityevaluators.org/blog/category/movement-grants",
+  "status": "open",
+  "order": 18
+}

@@ -1,0 +1,10 @@
+{
+  "id": "add-rethink-priorities",
+  "name": "Add Rethink Priorities",
+  "topic": "Whole-field questions",
+  "kind": "New organization and its grants",
+  "detail": "A research group whose studies shape where others give. Coefficient Giving’s archive lists about $7 million in grants. Add the organization, its public leaders, its grants, and one campaign with what came of it. If you can’t add every grant, say on its page which years are missing.",
+  "start_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+  "status": "open",
+  "order": 23
+}

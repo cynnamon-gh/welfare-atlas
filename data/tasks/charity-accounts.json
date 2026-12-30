@@ -1,0 +1,10 @@
+{
+  "id": "charity-accounts",
+  "name": "Add yearly income and spending for one charity",
+  "topic": "Funders and money",
+  "kind": "Add a budget",
+  "detail": "Most pages show only grants from two funders. Find one charity’s public accounts and add its total income and spending, so readers can see how much is missing.",
+  "start_url": "https://projects.propublica.org/nonprofits/",
+  "status": "open",
+  "order": 20
+}

@@ -1,0 +1,10 @@
+{
+  "id": "faunalytics-evidence",
+  "name": "Link one campaign to independent research",
+  "topic": "Whole-field questions",
+  "kind": "Independent check",
+  "detail": "Pick a campaign marked “our reading” and search Faunalytics’ research library for studies of that approach. Add what you find as a fact, even if it disagrees with us.",
+  "start_url": "https://faunalytics.org/",
+  "status": "open",
+  "order": 24
+}

@@ -1,0 +1,10 @@
+{
+  "id": "regions-missing",
+  "name": "Which regions are missing?",
+  "topic": "Whole-field questions",
+  "kind": "Test a possible gap",
+  "detail": "List the countries the atlas covers, then find two groups in Africa, Latin America, or the Middle East that it leaves out.",
+  "start_url": "https://funds.effectivealtruism.org/api/grants",
+  "status": "open",
+  "order": 25
+}
