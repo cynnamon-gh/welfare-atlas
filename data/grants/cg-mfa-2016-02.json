@@ -1,0 +1,17 @@
+{
+  "id": "cg-mfa-2016-02",
+  "funder": "coefficient-giving",
+  "recipient": "mercy-for-animals",
+  "amount_usd": 1000000,
+  "date": "2016-02",
+  "purpose": "Company campaigns against caged eggs",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Mercy For Animals — Corporate Cage-Free Campaigns (2016)",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "cage-free-eggs"
+}

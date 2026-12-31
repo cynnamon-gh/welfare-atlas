@@ -1,0 +1,16 @@
+{
+  "id": "cg-mfa-2021-01",
+  "funder": "coefficient-giving",
+  "recipient": "mercy-for-animals",
+  "amount_usd": 69750,
+  "date": "2021-01",
+  "purpose": "Projects by US Black activists, chosen by The People’s Fund",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Open Philanthropy recommended a grant of $69,750 to Mercy For Animals to support farm animal welfare projects selected by The People’s Fund as part of its effort to fund U.S.-based Black activists working to build a compassionate plant-based food system by reducing animal suffering and helping communities thrive.",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

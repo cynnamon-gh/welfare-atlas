@@ -1,0 +1,78 @@
+{
+  "id": "canada-scorecard",
+  "name": "Scoring Canada’s food companies",
+  "org": "mercy-for-animals",
+  "animals": [
+    "chicken"
+  ],
+  "countries": [
+    "Canada"
+  ],
+  "summary": "Ranks big food companies in public on whether they kept their promises about caged eggs and chickens raised for meat.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "Restaurants moved, but big grocery chains mostly didn’t. Only 21% of Canada’s egg production is cage-free, far behind the UK and the US.",
+  "facts": [
+    {
+      "label": "Restaurants",
+      "value": "52% of those scored are fully cage-free",
+      "source": {
+        "url": "https://file-cdn.mercyforanimals.org/mercy4animals.wpengine.com/sites/450/2026/06/CAWS-2026-Canada-Scorecard-PDF-Report-3.pdf",
+        "title": "Mercy For Animals: 2026 Canada scorecard (PDF)",
+        "quote": "52% of all evaluated restaurants are now fully cage-free.",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Companies that finished",
+      "value": "15 of the 46 scored, up 60% since 2024",
+      "source": {
+        "url": "https://file-cdn.mercyforanimals.org/mercy4animals.wpengine.com/sites/450/2026/06/CAWS-2026-Canada-Scorecard-PDF-Report-3.pdf",
+        "title": "Mercy For Animals: 2026 Canada scorecard (PDF)",
+        "quote": "15 COMPANIES have fulfilled their cage-free policies—a 60% increase since 2024.",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Grocery chains",
+      "value": "Sobeys has been stuck at about 17% cage-free for five years. Loblaw reports 18%, and Metro 14%",
+      "source": {
+        "url": "https://file-cdn.mercyforanimals.org/mercy4animals.wpengine.com/sites/450/2026/06/CAWS-2026-Canada-Scorecard-PDF-Report-3.pdf",
+        "title": "Mercy For Animals: 2026 Canada scorecard (PDF)",
+        "quote": "In Canada, Sobeys has remained at approximately 17% cage-free sales for five consecutive years, while Loblaw Companies reports 18% and Metro Inc. reports 14%.",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Companies that went backwards",
+      "value": "Eight now accept larger “enriched” cages",
+      "source": {
+        "url": "https://file-cdn.mercyforanimals.org/mercy4animals.wpengine.com/sites/450/2026/06/CAWS-2026-Canada-Scorecard-PDF-Report-3.pdf",
+        "title": "Mercy For Animals: 2026 Canada scorecard (PDF)",
+        "quote": "Eight companies have weakened their animal welfare commitments by accepting “enriched” cages as an alternative to cage-free sourcing",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Canada compared",
+      "value": "21% cage-free, against 82% in the UK and 47% in the US",
+      "source": {
+        "url": "https://mercyforanimals.org/blog/new-report-ten-years-after-their-promises-canadas-biggest-food-companies-are-still-failing-millions-of-animals/",
+        "title": "Mercy For Animals: 2026 Canada scorecard announcement",
+        "quote": "While the United Kingdom has reached 82% cage-free production and the United States has reached 47%, Canada lags at just 21%.",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "All of these figures come from Mercy For Animals’ own report."
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "What the scorecard costs to make",
+    "How many companies changed because of it"
+  ]
+}

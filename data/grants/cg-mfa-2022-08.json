@@ -1,0 +1,17 @@
+{
+  "id": "cg-mfa-2022-08",
+  "funder": "coefficient-giving",
+  "recipient": "mercy-for-animals",
+  "amount_usd": 12470000,
+  "date": "2022-08",
+  "purpose": "Company campaigns on caged eggs and chickens raised for meat, worldwide",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Open Philanthropy recommended a grant of $12,470,000 over two years to Mercy for Animals (MFA) to support their broiler welfare and cage-free corporate campaigns in the United States, Latin America, and globally",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "note": "Part of this was for The People’s Fund, which gives grants to other groups."
+}

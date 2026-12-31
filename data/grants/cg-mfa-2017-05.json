@@ -1,0 +1,16 @@
+{
+  "id": "cg-mfa-2017-05",
+  "funder": "coefficient-giving",
+  "recipient": "mercy-for-animals",
+  "amount_usd": 500000,
+  "date": "2017-05",
+  "purpose": "Starting farm animal work in India, including investigations, company campaigns, research, and policy",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "The Open Philanthropy Project recommended a grant of $500,000 to Mercy For Animals to support new farm animal welfare work in India.",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

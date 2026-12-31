@@ -2,6 +2,19 @@
   "id": "better-chicken-commitment",
   "name": "Better Chicken Commitment",
   "org": "the-humane-league",
+  "also_run_by": [
+    {
+      "to": "mercy-for-animals",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "to support its broiler chicken welfare corporate campaigns in the U.S.",
+        "checked": "2026-12-31",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    }
+  ],
   "animals": [
     "chicken"
   ],

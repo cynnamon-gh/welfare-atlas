@@ -1,0 +1,65 @@
+{
+  "id": "mercy-for-animals",
+  "name": "Mercy For Animals",
+  "summary": "Investigates factory farms and pushes food companies and governments to treat farmed animals better, mainly in the Americas and Asia.",
+  "role": "charity",
+  "animals": [
+    "chicken",
+    "pig",
+    "cow"
+  ],
+  "countries": [
+    "United States",
+    "Canada",
+    "Brazil",
+    "Mexico",
+    "India"
+  ],
+  "work": [
+    "corporate",
+    "public education",
+    "policy"
+  ],
+  "facts": [
+    {
+      "label": "Where it works",
+      "value": "Brazil, Canada, India, Mexico, Southeast Asia, and the United States",
+      "source": {
+        "url": "https://mercyforanimals.org/blog/new-report-ten-years-after-their-promises-canadas-biggest-food-companies-are-still-failing-millions-of-animals/",
+        "title": "Mercy For Animals: 2026 Canada scorecard announcement",
+        "quote": "Active in Brazil, Canada, India, Mexico, Southeast Asia, and the United States",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Its own count of results",
+      "value": "More than 100 investigations, and influence on more than 500 company policies",
+      "source": {
+        "url": "https://mercyforanimals.org/blog/new-report-ten-years-after-their-promises-canadas-biggest-food-companies-are-still-failing-millions-of-animals/",
+        "title": "Mercy For Animals: 2026 Canada scorecard announcement",
+        "quote": "has conducted over 100 investigations of factory farms and slaughterhouses, influenced over 500 corporate policies",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Leadership change",
+      "value": "Its president left in November 2025 after more than seven years",
+      "source": {
+        "url": "https://mercyforanimals.org/blog/new-chapter/",
+        "title": "Mercy For Animals: new leadership (November 2025)",
+        "quote": "After more than seven years of service, Leah Garcés’ tenure with Mercy For Animals has come to a close.",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Its total yearly income and spending",
+    "How its grants are split between eggs and chickens raised for meat",
+    "What it stopped doing after the 2025 change, apart from Transfarmation",
+    "Coefficient Giving grants after mid-2025, when its archive ends"
+  ]
+}

@@ -129,7 +129,7 @@ If you find a full budget, an organization can also have a `budget`. See `data/o
 }
 ```
 
-**Grant** in `data/grants/`. `campaign`, `note`, and `outcome` are optional, and `campaign` must be run by the recipient; `outcome` is a fact with its own source:
+**Grant** in `data/grants/`. `campaign`, `note`, and `outcome` are optional, and `campaign` must be run by the recipient (listed in its `org` or `also_run_by`); `outcome` is a fact with its own source:
 
 ```json
 {
@@ -145,13 +145,14 @@ If you find a full budget, an organization can also have a `budget`. See `data/o
 }
 ```
 
-**Campaign** in `data/campaigns/`. Leave out `spending` if you found none. `reported_by` says whose figure it is:
+**Campaign** in `data/campaigns/`. If several groups run the same campaign, keep one record: put one group in `org` and the others in `also_run_by`. Leave that out if there is only one, and leave out `spending` if you found none. `reported_by` says whose figure it is:
 
 ```json
 {
   "id": "example-campaign",
   "name": "Example campaign",
   "org": "example-charity",
+  "also_run_by": [{"to": "another-charity", "source": {}}],
   "animals": ["fish"],
   "countries": ["India"],
   "summary": "One sentence on what they tried to do.",

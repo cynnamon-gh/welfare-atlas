@@ -1,0 +1,59 @@
+{
+  "id": "transfarmation",
+  "name": "Transfarmation",
+  "org": "mercy-for-animals",
+  "animals": [
+    "chicken",
+    "pig",
+    "cow"
+  ],
+  "countries": [
+    "United States"
+  ],
+  "summary": "Helps farmers who raise animals switch to growing crops such as mushrooms and vegetables. It left Mercy For Animals in November 2026 and is now part of EarthShare.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "It has shown that a farm can switch, with nine farm stories on its site. That is a small number, and we found nothing on whether the farms earn enough without support.",
+  "facts": [
+    {
+      "label": "Farms that switched",
+      "value": "Nine farm stories: chicken, pig, dairy, and cattle farms",
+      "source": {
+        "url": "https://thetransfarmationproject.org/farmers/",
+        "title": "Transfarmation: farmers",
+        "quote": "Click on farmer profiles below to learn more about Transfarmation-affiliated farm transitions.",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "We counted the stories on the page. The project may have helped other farms too."
+    },
+    {
+      "label": "New home",
+      "value": "EarthShare, from 20 November 2026",
+      "source": {
+        "url": "https://mercyforanimals.org/blog/mercy-for-animals-announces-strategic-transition-of-transfarmation-to-earthshare-2/",
+        "title": "Mercy For Animals: Transfarmation moves to EarthShare (November 2026)",
+        "quote": "The Transfarmation Project will begin operating as a fiscally sponsored project of EarthShare on November 20, 2026.",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Places for farmers to visit",
+      "value": "Two, in North Carolina and Iowa",
+      "source": {
+        "url": "https://mercyforanimals.org/blog/mercy-for-animals-announces-strategic-transition-of-transfarmation-to-earthshare-2/",
+        "title": "Mercy For Animals: Transfarmation moves to EarthShare (November 2026)",
+        "quote": "The hub builds on Transfarmation’s first demonstration hub in North Carolina",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "What it has cost",
+    "Whether the farms make a living from the new crops",
+    "Why it left Mercy For Animals"
+  ]
+}

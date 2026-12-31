@@ -2,7 +2,7 @@
 """Checks every record. Run before you submit:  python3 tools/check.py
 Add --quotes to also open each source and confirm the quote is really there
 (add record ids after it to check only those, e.g. --quotes shrimp-welfare-project)."""
-import json, sys, re, html, urllib.request, datetime, unicodedata, zipfile
+import json, sys, re, html, urllib.request, datetime, unicodedata, zipfile, subprocess
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
@@ -57,7 +57,8 @@ for i, (kind, r) in recs.items():
         source(i, r.get('source')); ref(i, r.get('funder'), ['orgs']); ref(i, r.get('recipient'), ['orgs'])
         if r.get('campaign'):
             ref(i, r['campaign'], ['campaigns'])
-            if recs.get(r['campaign'], (0, {}))[1].get('org') != r.get('recipient'): errors.append(f'{i}: the campaign is not run by the grant recipient')
+            c = recs.get(r['campaign'], (0, {}))[1]
+            if r.get('recipient') not in [c.get('org')] + [a.get('to') for a in c.get('also_run_by', [])]: errors.append(f'{i}: the campaign is not run by the grant recipient')
         if not isinstance(r.get('amount_usd'), (int, float)) or r['amount_usd'] <= 0: errors.append(f'{i}: amount_usd must be a number')
         if not re.fullmatch(r'\d{4}(-(0[1-9]|1[0-2])| Q[1-4])?', str(r.get('date'))): errors.append(f'{i}: date must look like 2023-05, 2023 Q2, or 2023')
         elif int(r['date'][:4]) > datetime.date.today().year: errors.append(f'{i}: date is in the future')
@@ -86,6 +87,7 @@ for i, (kind, r) in recs.items():
             source(f'{i}, spending', s.get('source'))
             if not isinstance(s.get('amount_usd'), (int, float)) or not s.get('period') or not s.get('reported_by'): errors.append(f'{i}: spending needs amount_usd, period, and reported_by')
         ref(i, r.get('org'), ['orgs'])
+        for a in r.get('also_run_by', []): ref(i, a.get('to'), ['orgs']); source(f'{i}, also run by {a.get("to")}', a.get('source'))
         if r.get('outcome') not in OUTCOMES: errors.append(f'{i}: outcome must be one of {sorted(OUTCOMES)}')
         if r.get('judged_by') not in JUDGES: errors.append(f'{i}: judged_by must be one of {sorted(JUDGES)}')
     if kind == 'gaps' and (r.get('kind') not in GAPS or not r.get('facts')): errors.append(f'{i}: a gap needs a known kind and at least one piece of evidence')
@@ -116,7 +118,9 @@ def fetch(u):
     link = f'{m[1]}/htmlview/sheet?headers=true&gid={m[2]}' if m else u
     try:
         with urllib.request.urlopen(urllib.request.Request(link, headers={'User-Agent': 'Mozilla/5.0 (compatible; atlas-quote-checker)'}), timeout=40) as res:
-            t, is_html = res.read().decode('utf-8', 'ignore'), 'html' in res.headers.get('Content-Type', '')
+            raw, is_html = res.read(), 'html' in res.headers.get('Content-Type', '')
+        # PDFs need the pdftotext program (part of poppler-utils).
+        t = subprocess.run(['pdftotext', '-', '-'], input=raw, capture_output=True, check=True).stdout.decode('utf-8', 'ignore') if raw[:5] == b'%PDF-' else raw.decode('utf-8', 'ignore')
         if is_html: t = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'(?s)<(script|style)\b.*?</\1>', '', t)))
         return u, squash(t)
     except Exception as e: return u, e
