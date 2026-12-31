@@ -1,0 +1,80 @@
+{
+  "id": "better-chicken-commitment",
+  "name": "Better Chicken Commitment",
+  "org": "the-humane-league",
+  "animals": [
+    "chicken"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Asks companies to buy meat from slower-growing chickens that have more space and a less painful death. Many groups run this campaign, not only The Humane League.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "Companies signed up, but few have followed through. Only 6% of promises due by the end of 2025 had been kept. Europe did much better, at 35%, than North America, at 1%.",
+  "facts": [
+    {
+      "label": "Promises kept worldwide",
+      "value": "6% of those due by 2025, as of February 2026",
+      "source": {
+        "url": "https://faunalytics.org/tactics-in-practice-the-data-behind-corporate-outreach/",
+        "title": "Faunalytics: The data behind corporate outreach (March 2026)",
+        "quote": "shows that just 6% of global BCCs with a deadline of 2025 or earlier have been fulfilled",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "Counted by Faunalytics from the Chicken Watch tracker."
+    },
+    {
+      "label": "Companies that haven’t reported",
+      "value": "76% of those due by 2025",
+      "source": {
+        "url": "https://faunalytics.org/tactics-in-practice-the-data-behind-corporate-outreach/",
+        "title": "Faunalytics: The data behind corporate outreach (March 2026)",
+        "quote": "76% of companies that have committed to meet the BCC by 2025 or earlier haven’t publicly reported their progress",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Europe",
+      "value": "35% kept",
+      "source": {
+        "url": "https://faunalytics.org/tactics-in-practice-the-data-behind-corporate-outreach/",
+        "title": "Faunalytics: The data behind corporate outreach (March 2026)",
+        "quote": "35% of BCCs and 70% of cage-free egg pledges due by 2025 or earlier have already been met",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "North America",
+      "value": "1% kept",
+      "source": {
+        "url": "https://faunalytics.org/tactics-in-practice-the-data-behind-corporate-outreach/",
+        "title": "Faunalytics: The data behind corporate outreach (March 2026)",
+        "quote": "in North America, only 1% of BCC pledges with a deadline of 2025 or earlier have been achieved",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Next big deadline",
+      "value": "More than 350 promises were due in 2026",
+      "source": {
+        "url": "https://faunalytics.org/tactics-in-practice-the-data-behind-corporate-outreach/",
+        "title": "Faunalytics: The data behind corporate outreach (March 2026)",
+        "quote": "over 350 company commitments are due in 2026 for the BCC",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "We haven’t found how many were kept."
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "How many of the 2026 promises were kept",
+    "How many chickens now live under these standards",
+    "What the campaign cost in total"
+  ]
+}

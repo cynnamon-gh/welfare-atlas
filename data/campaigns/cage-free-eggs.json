@@ -1,0 +1,81 @@
+{
+  "id": "cage-free-eggs",
+  "name": "Getting companies to stop using caged eggs",
+  "org": "the-humane-league",
+  "animals": [
+    "chicken"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "Pushes food companies to promise cage-free eggs, then to keep the promise. Many groups run this campaign, not only The Humane League.",
+  "outcome": "partly worked",
+  "judged_by": "our reading",
+  "why": "Most companies kept their promise, but many missed the big 2025 deadline. As of February 2026, 64% of promises due by the end of 2025 had been kept.",
+  "facts": [
+    {
+      "label": "Promises kept, by an outside count",
+      "value": "64% of those due by 2025, as of February 2026",
+      "source": {
+        "url": "https://faunalytics.org/tactics-in-practice-the-data-behind-corporate-outreach/",
+        "title": "Faunalytics: The data behind corporate outreach (March 2026)",
+        "quote": "shows that only 64% of global cage-free egg commitments with a deadline of 2025 or earlier have been fulfilled, compared to 93% of those with a 2024 deadline",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "Counted by Faunalytics from the Chicken Watch tracker."
+    },
+    {
+      "label": "Promises kept, by the campaign’s own count",
+      "value": "92% of those due by 2024, as of July 2025",
+      "source": {
+        "url": "https://thehumaneleague.org/article/2025-cage-free-fulfillment-report",
+        "title": "The Humane League: 2025 cage-free fulfillment report",
+        "quote": "As of July 2025, 92% of cage-free egg commitments with deadlines of 2024 or earlier have been fulfilled",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "This leaves out promises due in 2025, the largest group."
+    },
+    {
+      "label": "Total by November 2026",
+      "value": "More than 1,700 promises kept, helping an estimated 100 million hens or more",
+      "source": {
+        "url": "https://menafn.com/1112014495/MORE-THAN-1700-CORPORATE-CAGE-FREE-EGG-COMMITMENTS-NOW-FULFILLED-WORLDWIDE-NEW-REPORT-FINDS",
+        "title": "Open Wing Alliance press release, November 2026",
+        "quote": "1,700+ corporate cage-free egg commitments have been fulfilled worldwide, with more than an estimated 100 million hens benefiting from these commitments",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "The campaign’s own estimate, out of more than 2,900 promises. Not all of them were due yet."
+    },
+    {
+      "label": "Still not reporting",
+      "value": "548 companies",
+      "source": {
+        "url": "https://menafn.com/1112014495/MORE-THAN-1700-CORPORATE-CAGE-FREE-EGG-COMMITMENTS-NOW-FULFILLED-WORLDWIDE-NEW-REPORT-FINDS",
+        "title": "Open Wing Alliance press release, November 2026",
+        "quote": "While 250 companies are reporting progress toward fulfillment, another 548 are not currently reporting progress",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    },
+    {
+      "label": "Change on US farms",
+      "value": "46% of hens are cage-free, up from 6% in 2015",
+      "source": {
+        "url": "https://faunalytics.org/tactics-in-practice-the-data-behind-corporate-outreach/",
+        "title": "Faunalytics: The data behind corporate outreach (March 2026)",
+        "quote": "yet recent data shows that only 46% of hens are currently cage-free (still a remarkable increase from 6% in 2015",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "Some of this comes from state laws, not company promises."
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "What the campaign cost in total",
+    "How much of the change would have happened without it"
+  ]
+}

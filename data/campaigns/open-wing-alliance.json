@@ -1,0 +1,70 @@
+{
+  "id": "open-wing-alliance",
+  "name": "Open Wing Alliance",
+  "org": "the-humane-league",
+  "animals": [
+    "chicken"
+  ],
+  "countries": [
+    "Global"
+  ],
+  "summary": "A network that trains, funds, and coordinates groups pushing companies to drop cages. The Humane League started it.",
+  "outcome": "worked",
+  "judged_by": "the funder",
+  "why": "It grew from 55 groups in 2018 to 84 in 2026. Its main funder says it is good at finding and training new groups. How well the campaigns themselves worked is judged separately.",
+  "facts": [
+    {
+      "label": "Funder’s view",
+      "value": "A strong record of finding groups, training them, and coordinating them",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "believes the Open Wing Alliance has a strong track record in identifying promising groups in new countries, training them in corporate campaigning, and coordinating them to achieve global corporate wins",
+        "checked": "2026-12-31",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    },
+    {
+      "label": "Size in 2018",
+      "value": "55 groups",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "the Open Wing Alliance, a global coalition of 55 grassroots groups",
+        "checked": "2026-12-31",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    },
+    {
+      "label": "Size in November 2026",
+      "value": "84 groups",
+      "source": {
+        "url": "https://menafn.com/1112014495/MORE-THAN-1700-CORPORATE-CAGE-FREE-EGG-COMMITMENTS-NOW-FULFILLED-WORLDWIDE-NEW-REPORT-FINDS",
+        "title": "Open Wing Alliance press release, November 2026",
+        "quote": "a global coalition of 84 animal protection organizations",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "Its own reports in 2025 gave 95, 84, and 82, so it isn’t growing steadily."
+    },
+    {
+      "label": "New cage-free policies in 2025",
+      "value": "216",
+      "source": {
+        "url": "https://thehumaneleague.org/article/2025-owa-end-of-year-review",
+        "title": "The Humane League: Open Wing Alliance in 2025",
+        "quote": "216 new cage-free policies are now secured",
+        "checked": "2026-12-31",
+        "seen": "page"
+      },
+      "note": "The network’s own count."
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Which groups it gives money to, and how much",
+    "Any review by someone who doesn’t fund it"
+  ]
+}

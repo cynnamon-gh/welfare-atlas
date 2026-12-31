@@ -1,10 +1,10 @@
 {
-  "id": "better-chicken-commitment",
+  "id": "add-better-chicken-commitment",
   "name": "Add the Better Chicken Commitment",
   "topic": "Chickens",
   "kind": "New campaign",
   "detail": "Companies promised better lives for chickens raised for meat. Early figures suggest few have met their deadlines. Find out how many, and why.",
   "start_url": "https://faunalytics.org/tactics-in-practice-the-data-behind-corporate-outreach/",
-  "status": "open",
+  "status": "done",
   "order": 7
 }

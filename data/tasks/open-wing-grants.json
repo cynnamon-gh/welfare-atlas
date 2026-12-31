@@ -1,0 +1,10 @@
+{
+  "id": "open-wing-grants",
+  "name": "Who gets money from the Open Wing Alliance?",
+  "topic": "Funders and money",
+  "kind": "New grants",
+  "detail": "The network passes grants on to groups around the world. Find who received them, how much, and when.",
+  "start_url": "https://openwingalliance.org/",
+  "status": "open",
+  "order": 30
+}

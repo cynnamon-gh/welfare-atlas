@@ -1,0 +1,15 @@
+{
+  "id": "awf-thl-2017-q4",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "the-humane-league",
+  "amount_usd": 10000,
+  "date": "2017 Q4",
+  "purpose": "Local campaigning and movement building",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: list of all grants (CSV)",
+    "quote": "Grassroots campaigning and movement building",
+    "checked": "2026-12-31",
+    "seen": "page"
+  }
+}

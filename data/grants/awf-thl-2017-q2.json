@@ -1,0 +1,15 @@
+{
+  "id": "awf-thl-2017-q2",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "the-humane-league",
+  "amount_usd": 30000,
+  "date": "2017 Q2",
+  "purpose": "Campaign groups for egg-laying hens and chickens raised for meat",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: list of all grants (CSV)",
+    "quote": "Campaigning groups for layer hens and broiler chickens",
+    "checked": "2026-12-31",
+    "seen": "page"
+  }
+}

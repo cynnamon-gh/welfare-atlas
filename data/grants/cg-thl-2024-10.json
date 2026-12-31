@@ -1,0 +1,16 @@
+{
+  "id": "cg-thl-2024-10",
+  "funder": "coefficient-giving",
+  "recipient": "the-humane-league",
+  "amount_usd": 8400000,
+  "date": "2024-10",
+  "purpose": "General support, including the Open Wing Alliance",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "Open Philanthropy recommended a grant of $8,400,000 to The Humane League (THL) for general support.",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

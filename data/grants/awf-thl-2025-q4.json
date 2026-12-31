@@ -1,0 +1,15 @@
+{
+  "id": "awf-thl-2025-q4",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "the-humane-league",
+  "amount_usd": 200000,
+  "date": "2025 Q4",
+  "purpose": "Training and grants for new campaign groups in the Global South",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: list of all grants (CSV)",
+    "quote": "Grants, training, and hands-on support to incubate and upskill emerging campaigning organizations in the Global South",
+    "checked": "2026-12-31",
+    "seen": "page"
+  }
+}

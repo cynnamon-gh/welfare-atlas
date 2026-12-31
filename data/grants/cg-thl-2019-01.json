@@ -1,0 +1,17 @@
+{
+  "id": "cg-thl-2019-01",
+  "funder": "coefficient-giving",
+  "recipient": "the-humane-league",
+  "amount_usd": 750000,
+  "date": "2019-01",
+  "purpose": "Company campaigns for chickens raised for meat",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "The Open Philanthropy Project recommended a grant of $750,000 to The Humane League to support corporate campaigns to improve the welfare of broiler chickens.",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "better-chicken-commitment"
+}

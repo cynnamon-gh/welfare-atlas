@@ -27,6 +27,7 @@ nav a[aria-current]{box-shadow:inset 0 -3px var(--coral)}
 main>section{padding-block:36px 64px}
 #home{padding-block:20px 44px;background:var(--sea);color:#fff}
 #home h1{max-width:34ch;margin-bottom:12px}#home a{color:#ffc3b3}
+#pick{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}#pick button{font:inherit;font-weight:600;color:#fff;background:none;border:1px solid #9fd0c4;border-radius:3px;padding:9px 14px;cursor:pointer}#pick button[aria-pressed=true]{background:#fff;color:#0d2626;border-color:#fff}
 #map{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(26px,10vw,130px);margin-top:26px}
 #map svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #map div{display:flex;flex-direction:column;gap:12px;position:relative}#map h2+.n{margin-top:auto}#map .n:last-child{margin-bottom:auto}
@@ -68,6 +69,7 @@ footer a{color:#ffc3b3}footer{background:var(--sea);color:#fff;padding-block:28p
 <section id="home">
 <h1>Who is helping animals, and what has worked</h1>
 <p id="intro"></p>
+<div id="pick" role="group" aria-label="Animals to show on the map"></div>
 <div id="map"></div>
 <p class="cap" id="cap"></p>
 </section>
@@ -145,14 +147,17 @@ const record=r=>{const k=kindOf[r.id];let b='',up={orgs:'organizations',people:'
  $('view').innerHTML=`<a class="back" href="#${up}">All ${up}</a><h1>${E(r.name)}</h1>${r.summary?`<p class="lead">${E(r.summary)}</p>`:'<br>'}${b}${H('We couldn’t find',r.unknown?.length?`<ul>${r.unknown.map(u=>`<li>${E(u)}</li>`).join('')}</ul>`:'')}<p style="margin-top:36px"><a href="#contribute">Add or correct something</a></p>`};
 /* map */
 const mapped=D.orgs.filter(o=>o.role=='charity'||o.role=='university');
-const edges=[];for(const f of funders)for(const o of mapped){const m=sum(D.grants.filter(g=>g.funder==f.id&&g.recipient==o.id));if(m)edges.push([f.id,o.id,m])}
-for(const c of D.campaigns)edges.push([c.org,c.id,sum(tied(c))]);
+const AQ=['fish','shrimp','crab and lobster','octopus'],PICKS=[['Fish and shrimp',a=>AQ.includes(a)],['Chickens',a=>a=='chicken'],['Everything',()=>true]];
+let pick=0,edges=[],hot=null;
 const node=(id,s)=>`<a class="n" href="#${id}" data-id="${id}">${E(by[id].name)}<small>${s}</small></a>`;
-$('map').innerHTML=`<svg aria-hidden="true"></svg><div><h2>Funders</h2>${funders.map(f=>node(f.id,usd(sum(D.grants.filter(g=>g.funder==f.id)))+' given')).join('')}</div><div><h2>Organizations</h2>${mapped.map(o=>node(o.id,usd(sum(grouped(o)))+' received')).join('')}</div><div class="camps"><h2>Campaigns</h2>${mapped.flatMap(o=>D.campaigns.filter(c=>c.org==o.id)).map(c=>node(c.id,(sum(tied(c))?usd(sum(tied(c)))+' in grants. ':c.spending?usd(c.spending[0].amount_usd)+` ${how(c.spending[0])}. `:'')+cap(c.outcome)+({"the organization itself":", by its own account","the funder":", says its funder"}[c.judged_by]||""))).join('')}</div>`;
-let hot=null;
+const draw=()=>{const ok=r=>r.animals.some(PICKS[pick][1]),os=mapped.filter(ok),cs=D.campaigns.filter(c=>ok(c)&&os.some(o=>o.id==c.org));
+edges=[];for(const f of funders)for(const o of os){const m=sum(D.grants.filter(g=>g.funder==f.id&&g.recipient==o.id));if(m)edges.push([f.id,o.id,m])}
+for(const c of cs)edges.push([c.org,c.id,sum(tied(c))]);
+$('map').innerHTML=`<svg aria-hidden="true"></svg><div><h2>Funders</h2>${funders.filter(f=>edges.some(e=>e[0]==f.id)).map(f=>node(f.id,usd(sum(D.grants.filter(g=>g.funder==f.id&&os.some(o=>o.id==g.recipient))))+' given')).join('')}</div><div><h2>Organizations</h2>${os.map(o=>node(o.id,usd(sum(grouped(o)))+' received')).join('')}</div><div class="camps"><h2>Campaigns</h2>${os.flatMap(o=>cs.filter(c=>c.org==o.id)).map(c=>node(c.id,(sum(tied(c))?usd(sum(tied(c)))+' in grants. ':c.spending?usd(c.spending[0].amount_usd)+` ${how(c.spending[0])}. `:'')+cap(c.outcome)+({"the organization itself":", by its own account","the funder":", says its funder"}[c.judged_by]||""))).join('')}</div>`;
+$('pick').innerHTML=PICKS.map(([n],i)=>`<button type="button" aria-pressed="${i==pick}">${n}</button>`).join('');hot=null;wires();caption(os,cs)};
 const wires=()=>{const m=$('map'),svg=m.querySelector('svg');let b=m.getBoundingClientRect();const max=Math.max(...edges.map(e=>e[2]));if(!b.width)return;const shown=edges.filter(e=>m.querySelector(`[data-id="${e[1]}"]`).offsetWidth);
  const box=id=>m.querySelector(`[data-id="${id}"]`).getBoundingClientRect(),W=e=>e[2]?2+(b.width<500?9:20)*Math.sqrt(e[2]/max):2.5,at={};
- const wide=getComputedStyle(svg).display!='none';for(const f of funders){const t=edges.filter(e=>e[0]==f.id).reduce((t,e)=>t+W(e)+3,13);m.querySelector(`[data-id="${f.id}"]`).style.minHeight=wide?t+'px':''}b=m.getBoundingClientRect();
+ const wide=getComputedStyle(svg).display!='none';for(const f of funders.filter(f=>edges.some(e=>e[0]==f.id))){const t=edges.filter(e=>e[0]==f.id).reduce((t,e)=>t+W(e)+3,13);m.querySelector(`[data-id="${f.id}"]`).style.minHeight=wide?t+'px':''}b=m.getBoundingClientRect();
  const spread=(i,side)=>{const g={};shown.forEach(e=>(g[e[i]]||=[]).push(e));for(const id in g){const r=box(id),es=g[id].sort((x,y)=>box(x[1-i]).top-box(y[1-i]).top);let tot=es.reduce((t,e)=>t+W(e)+3,-3),y=r.top-b.top+r.height/2-tot/2;for(const e of es){at[e+side]=[(side=='o'?r.right:r.left)-b.left,y+W(e)/2];y+=W(e)+3}}};
  spread(0,'o');spread(1,'i');
  svg.innerHTML=shown.map(e=>{const[x,y]=at[e+'o'],[u,v]=at[e+'i'],c=(x+u)/2,on=!hot||e[0]==hot||e[1]==hot;return`<path d="M${x},${y}C${c},${y} ${c},${v} ${u},${v}" fill="none" stroke="${e[2]?'#ff7a5c':'#9fd0c4'}" stroke-width="${W(e)}" opacity="${on?.95:.15}"/>`}).join('');
@@ -160,11 +165,13 @@ const wires=()=>{const m=$('map'),svg=m.querySelector('svg');let b=m.getBounding
 const setHot=id=>{if(id!=hot){hot=id;wires()}};
 $('map').addEventListener('pointerover',e=>e.pointerType=='mouse'&&setHot(e.target.closest('.n')?.dataset.id||null));$('map').addEventListener('pointerleave',()=>setHot(null));
 $('map').addEventListener('focusin',e=>e.target.matches(':focus-visible')&&setHot(e.target.dataset.id));$('map').addEventListener('focusout',()=>setHot(null));
-const mapRO=new ResizeObserver(wires);mapRO.observe($('map'));
+$('pick').addEventListener('click',e=>{const i=[...$('pick').children].indexOf(e.target);if(i>=0){pick=i;draw();$('pick').children[i].focus()}});
+const mapRO=new ResizeObserver(wires);
 const N=D.grants.length,un=[];(function walk(o){if(o&&typeof o=='object'){if(o.seen)un.push(o.seen);else Object.values(o).forEach(walk)}})(D);
-$('intro').textContent=`We’re starting with fish and shrimp. So far we have found ${usd(sum(D.grants))} in ${N} grants to ${mapped.length} organizations since ${D.grants.map(g=>g.date).sort()[0].slice(0,4)}, and looked at what came of ${D.campaigns.length} campaigns.`;
+$('intro').textContent=`We started with fish and shrimp, and are now adding chickens. So far we have found ${usd(sum(D.grants))} in ${N} grants to ${mapped.length} organizations since ${D.grants.map(g=>g.date).sort()[0].slice(0,4)}, and looked at what came of ${D.campaigns.length} campaigns.`;
 const both=D.people.filter(p=>p.links.length>1);
-$('cap').innerHTML=`Coral lines are grants, and thicker means more money. <span class="camps">Campaign lines show only grants that name the campaign: ${usd(sum(D.grants.filter(g=>g.campaign)))} of the total. The rest is general support or covers several things. </span><span class="narrow">What came of the money is under <a href="#campaigns">Campaigns</a>. </span>This is only part of the field: just two funders are covered, and one of them has given about $38 million for fish and shrimp in all. `+both.map(p=>`${A(p.id)} connects ${p.links.map(l=>A(l.to)).join(' and ')}.`).join(' ');
+const caption=(os,cs)=>{const gs=D.grants.filter(g=>os.some(o=>o.id==g.recipient)),NOTE=['one of them has given about $38 million for fish and shrimp in all.','only one chicken group has been added. One funder’s chicken programs alone list about $128 million in grants.','chickens have only just been started.'];$('cap').innerHTML=`Coral lines are grants, and thicker means more money. <span class="camps">Campaign lines show only grants that name the campaign: ${usd(sum(gs.filter(g=>g.campaign)))} of ${usd(sum(gs))}. The rest is general support or covers several things. </span><span class="narrow">What came of the money is under <a href="#campaigns">Campaigns</a>. </span>This is only part of the field: just two funders are covered, and ${NOTE[pick]} `+both.filter(p=>p.links.every(l=>os.some(o=>o.id==l.to))).map(p=>`${A(p.id)} connects ${p.links.map(l=>A(l.to)).join(' and ')}.`).join(' ')};
+draw();mapRO.observe($('map'));
 const startHTML=`<h2 style="margin-top:0">Where to start</h2><div class="start"><div><h3><a href="#organizations">New to this?</a></h3><p>See who does what, by animal, country, and type of work.</p></div><div><h3><a href="#gaps">Funding or founding?</a></h3><p>See what seems to be missing, and the evidence for it.</p></div><div><h3><a href="#campaigns">Already in the field?</a></h3><p>See what others tried, including what didn’t work.</p></div></div>
 <h2>How sure are we?</h2><p>${un.filter(x=>x!='search').length} of the ${un.length} sourced claims come from pages or files we opened, with the exact words quoted. The other ${un.filter(x=>x=='search').length} were seen only in search results, because those sites block automated visitors. They are marked “not yet confirmed” until a person checks them. <a href="#sources">See every source</a>.</p>`;
 /* copying */

@@ -1,0 +1,18 @@
+{
+  "id": "dan-shannon",
+  "name": "Dan Shannon",
+  "links": [
+    {
+      "to": "the-humane-league",
+      "relation": "Chief Executive Officer",
+      "source": {
+        "url": "https://thehumaneleague.org/our-leadership",
+        "title": "The Humane League: leadership",
+        "quote": "is the Chief Executive Officer of The Humane League",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": "cg-thl-2019-03",
+  "funder": "coefficient-giving",
+  "recipient": "the-humane-league",
+  "amount_usd": 1565000,
+  "date": "2019-03",
+  "purpose": "Grants, events, and running costs for the Open Wing Alliance",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "The Open Philanthropy Project recommended a grant of $1,565,000 over two years to The Humane League to support program grants, events, and associated costs for the Open Wing Alliance.",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "open-wing-alliance"
+}

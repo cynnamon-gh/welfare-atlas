@@ -1,10 +1,10 @@
 {
   "id": "add-humane-league-uk",
-  "name": "Add The Humane League UK’s farmed fish work",
-  "kind": "New organization and one grant",
-  "detail": "The EA Funds page for May 2022 to March 2024 lists a July 2022 grant.",
-  "start_url": "https://funds.effectivealtruism.org/payouts/2022-2024-animal-welfare-fund-grants",
+  "name": "Add The Humane League UK",
+  "kind": "New organization, its grants, and a court case",
+  "detail": "A separate charity from The Humane League. Add its chicken and farmed fish grants from both funders, and the court case over fast-growing chickens, which it lost in December 2024.",
+  "start_url": "https://thehumaneleague.org.uk/article/what-does-the-court-result-mean",
   "status": "open",
-  "order": 2,
-  "topic": "Fish, shrimp, and other aquatic animals"
+  "order": 1,
+  "topic": "Chickens"
 }

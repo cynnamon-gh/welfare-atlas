@@ -1,0 +1,16 @@
+{
+  "id": "cg-thl-2018-12",
+  "funder": "coefficient-giving",
+  "recipient": "the-humane-league",
+  "amount_usd": 22000,
+  "date": "2018-12",
+  "purpose": "A Latin America summit for campaign groups",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "The Open Philanthropy Project recommended a grant of $22,000 to the Humane League to cover the costs of a Latin America regional summit held in November 2018.",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  }
+}

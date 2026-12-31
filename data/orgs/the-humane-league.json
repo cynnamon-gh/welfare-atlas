@@ -1,0 +1,39 @@
+{
+  "id": "the-humane-league",
+  "name": "The Humane League",
+  "summary": "Pushes food companies to treat chickens better, and runs the Open Wing Alliance, a worldwide network of groups doing the same.",
+  "role": "charity",
+  "animals": [
+    "chicken"
+  ],
+  "countries": [
+    "United States",
+    "Global"
+  ],
+  "work": [
+    "corporate",
+    "coalition",
+    "public education"
+  ],
+  "facts": [
+    {
+      "label": "What the largest grants pay for",
+      "value": "More company campaigns on caged eggs and on chickens raised for meat, around the world",
+      "source": {
+        "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+        "title": "Coefficient Giving: grants archive (CSV)",
+        "quote": "This funding will support a global expansion of THL’s corporate cage-free and broiler welfare campaigns.",
+        "checked": "2026-12-31",
+        "seen": "file",
+        "file": "coefficient-giving-grants.csv"
+      }
+    }
+  ],
+  "links": [],
+  "unknown": [
+    "Its total yearly income and spending. The charity filings site blocks automated visitors.",
+    "How much it spends on each campaign",
+    "Which groups the Open Wing Alliance gives money to, and how much",
+    "Coefficient Giving grants after mid-2025, when its archive ends"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "alicia-rodriguez",
+  "name": "Alicia Rodriguez",
+  "links": [
+    {
+      "to": "the-humane-league",
+      "relation": "Chair of the board",
+      "source": {
+        "url": "https://thehumaneleague.org/our-leadership",
+        "title": "The Humane League: leadership",
+        "quote": "Alicia Rodriguez Chair",
+        "checked": "2026-12-31",
+        "seen": "page"
+      }
+    }
+  ],
+  "facts": []
+}

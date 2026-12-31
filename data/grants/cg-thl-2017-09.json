@@ -1,0 +1,17 @@
+{
+  "id": "cg-thl-2017-09",
+  "funder": "coefficient-giving",
+  "recipient": "the-humane-league",
+  "amount_usd": 2000000,
+  "date": "2017-09",
+  "purpose": "Expanding company campaigns in Europe, and adding chickens raised for meat",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "The Open Philanthropy Project recommended a grant of $2,000,000 over two years to The Humane League to support the Open Wing Alliance to expand corporate campaigns in Europe.",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "campaign": "open-wing-alliance"
+}

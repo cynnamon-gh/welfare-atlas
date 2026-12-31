@@ -1,0 +1,17 @@
+{
+  "id": "awf-thl-2024-q4",
+  "funder": "ea-animal-welfare-fund",
+  "recipient": "the-humane-league",
+  "amount_usd": 200000,
+  "date": "2024 Q4",
+  "purpose": "Grants to other groups, so that companies keep their 2025 cage-free promises",
+  "source": {
+    "url": "https://funds.effectivealtruism.org/api/grants",
+    "title": "EA Funds: list of all grants (CSV)",
+    "quote": "Funding for strategic regranting to drive fulfillment of the 2025 cage-free corporate commitments in key regions",
+    "checked": "2026-12-31",
+    "seen": "page"
+  },
+  "campaign": "open-wing-alliance",
+  "note": "The fund lists the Open Wing Alliance as the recipient. The Humane League runs it."
+}

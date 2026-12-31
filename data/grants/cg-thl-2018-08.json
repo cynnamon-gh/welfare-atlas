@@ -1,0 +1,17 @@
+{
+  "id": "cg-thl-2018-08",
+  "funder": "coefficient-giving",
+  "recipient": "the-humane-league",
+  "amount_usd": 10000000,
+  "date": "2018-08",
+  "purpose": "General support for three and a half years",
+  "source": {
+    "url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+    "title": "Coefficient Giving: grants archive (CSV)",
+    "quote": "The Open Philanthropy Project recommended a grant of $10,000,000 over 3.5 years to The Humane League (THL) for general support.",
+    "checked": "2026-12-31",
+    "seen": "file",
+    "file": "coefficient-giving-grants.csv"
+  },
+  "note": "The funder says this combined, renewed, and expanded four earlier grants."
+}
